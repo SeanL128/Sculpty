@@ -1,0 +1,33 @@
+{
+  "originHash" : "d1b8e2590a27307e416a5548a477576d997bf41ea9d5918c4da272da2ad34c40",
+  "pins" : [
+    {
+      "identity" : "popups?tab=readme-ov-file",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Mijick/Popups?tab=readme-ov-file",
+      "state" : {
+        "revision" : "62457a91042e8ef68615fd8d2d27eb8240d2cd5b",
+        "version" : "4.0.1"
+      }
+    },
+    {
+      "identity" : "swiftui-charts",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/spacenation/swiftui-charts",
+      "state" : {
+        "revision" : "b044e7eb04d0026490eecb115f4fc07197dad942",
+        "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "swiftui-shapes",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/spacenation/swiftui-shapes.git",
+      "state" : {
+        "revision" : "c58b15c37eae9bd20525c6daa93a06a689ca75cb",
+        "version" : "1.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
