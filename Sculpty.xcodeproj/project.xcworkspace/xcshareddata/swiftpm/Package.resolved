@@ -1,5 +1,5 @@
 {
-  "originHash" : "d1b8e2590a27307e416a5548a477576d997bf41ea9d5918c4da272da2ad34c40",
+  "originHash" : "45957d93f9d9ce1f79de4bc7546eeb279c886cfeb1f125836f76b398db50e4e4",
   "pins" : [
     {
       "identity" : "popups?tab=readme-ov-file",
@@ -8,6 +8,33 @@
       "state" : {
         "revision" : "62457a91042e8ef68615fd8d2d27eb8240d2cd5b",
         "version" : "4.0.1"
+      }
+    },
+    {
+      "identity" : "swift-hash",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tayloraswift/swift-hash",
+      "state" : {
+        "revision" : "ea0b9fc3152ed5941dd82e4a01e65f99fe1a75d2",
+        "version" : "0.7.1"
+      }
+    },
+    {
+      "identity" : "swift-noise",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tayloraswift/swift-noise",
+      "state" : {
+        "revision" : "8e35a914d28e4123a749955de19e275488343751",
+        "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "swift-png",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tayloraswift/swift-png",
+      "state" : {
+        "revision" : "d444d98aa32f022bf4a8e74b5a697c7ee856a6ad",
+        "version" : "4.4.9"
       }
     },
     {

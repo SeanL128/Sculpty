@@ -11,6 +11,7 @@
 		9D498FF22D62F672004457DB /* Neumorphic in Frameworks */ = {isa = PBXBuildFile; productRef = 9D498FF12D62F672004457DB /* Neumorphic */; };
 		9DBCC5772D618EC500F6821C /* Charts in Frameworks */ = {isa = PBXBuildFile; productRef = 9DBCC5762D618EC500F6821C /* Charts */; };
 		9DBCC57D2D61B11C00F6821C /* MijickPopups in Frameworks */ = {isa = PBXBuildFile; productRef = 9DBCC57C2D61B11C00F6821C /* MijickPopups */; };
+		9DFDC4152D7561C800C15FDA /* Noise in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFDC4142D7561C800C15FDA /* Noise */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -86,6 +87,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				9D498FF22D62F672004457DB /* Neumorphic in Frameworks */,
+				9DFDC4152D7561C800C15FDA /* Noise in Frameworks */,
 				9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */,
 				9DBCC5772D618EC500F6821C /* Charts in Frameworks */,
 				9DBCC57D2D61B11C00F6821C /* MijickPopups in Frameworks */,
@@ -154,6 +156,7 @@
 				9DBCC57C2D61B11C00F6821C /* MijickPopups */,
 				9D498FEE2D62F658004457DB /* SwiftUICharts */,
 				9D498FF12D62F672004457DB /* Neumorphic */,
+				9DFDC4142D7561C800C15FDA /* Noise */,
 			);
 			productName = WorkoutTracker;
 			productReference = 9D80B11C2D34698C00F97B5E /* Sculpty.app */;
@@ -242,6 +245,7 @@
 				9DBCC57B2D61B11C00F6821C /* XCRemoteSwiftPackageReference "Popups" */,
 				9D498FED2D62F658004457DB /* XCLocalSwiftPackageReference "../Packages/ChartView-master" */,
 				9D498FF02D62F672004457DB /* XCLocalSwiftPackageReference "../Packages/neumorphic" */,
+				9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D80B11D2D34698C00F97B5E /* Products */;
@@ -653,6 +657,14 @@
 				minimumVersion = 4.0.1;
 			};
 		};
+		9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tayloraswift/swift-noise";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -673,6 +685,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 9DBCC57B2D61B11C00F6821C /* XCRemoteSwiftPackageReference "Popups" */;
 			productName = MijickPopups;
+		};
+		9DFDC4142D7561C800C15FDA /* Noise */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */;
+			productName = Noise;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
