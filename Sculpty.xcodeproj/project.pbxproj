@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		9D373ABC2D908C87007F258D /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D373ABB2D908C87007F258D /* MijickTimer */; };
 		9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */ = {isa = PBXBuildFile; productRef = 9D498FEE2D62F658004457DB /* SwiftUICharts */; };
 		9D498FF22D62F672004457DB /* Neumorphic in Frameworks */ = {isa = PBXBuildFile; productRef = 9D498FF12D62F672004457DB /* Neumorphic */; };
 		9DBCC5772D618EC500F6821C /* Charts in Frameworks */ = {isa = PBXBuildFile; productRef = 9DBCC5762D618EC500F6821C /* Charts */; };
@@ -87,6 +88,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				9D498FF22D62F672004457DB /* Neumorphic in Frameworks */,
+				9D373ABC2D908C87007F258D /* MijickTimer in Frameworks */,
 				9DFDC4152D7561C800C15FDA /* Noise in Frameworks */,
 				9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */,
 				9DBCC5772D618EC500F6821C /* Charts in Frameworks */,
@@ -157,6 +159,7 @@
 				9D498FEE2D62F658004457DB /* SwiftUICharts */,
 				9D498FF12D62F672004457DB /* Neumorphic */,
 				9DFDC4142D7561C800C15FDA /* Noise */,
+				9D373ABB2D908C87007F258D /* MijickTimer */,
 			);
 			productName = WorkoutTracker;
 			productReference = 9D80B11C2D34698C00F97B5E /* Sculpty.app */;
@@ -246,6 +249,7 @@
 				9D498FED2D62F658004457DB /* XCLocalSwiftPackageReference "../Packages/ChartView-master" */,
 				9D498FF02D62F672004457DB /* XCLocalSwiftPackageReference "../Packages/neumorphic" */,
 				9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */,
+				9D373ABA2D908C87007F258D /* XCRemoteSwiftPackageReference "Timer" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D80B11D2D34698C00F97B5E /* Products */;
@@ -641,6 +645,14 @@
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		9D373ABA2D908C87007F258D /* XCRemoteSwiftPackageReference "Timer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Mijick/Timer/";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
 		9DBCC5752D618EC500F6821C /* XCRemoteSwiftPackageReference "swiftui-charts" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/spacenation/swiftui-charts";
@@ -668,6 +680,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		9D373ABB2D908C87007F258D /* MijickTimer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9D373ABA2D908C87007F258D /* XCRemoteSwiftPackageReference "Timer" */;
+			productName = MijickTimer;
+		};
 		9D498FEE2D62F658004457DB /* SwiftUICharts */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = SwiftUICharts;

@@ -1,5 +1,5 @@
 {
-  "originHash" : "45957d93f9d9ce1f79de4bc7546eeb279c886cfeb1f125836f76b398db50e4e4",
+  "originHash" : "96a00e47c199c808b84e857256afff01c6dd08fe3a5d96dfb958412aeadd7dd2",
   "pins" : [
     {
       "identity" : "popups?tab=readme-ov-file",
@@ -53,6 +53,15 @@
       "state" : {
         "revision" : "c58b15c37eae9bd20525c6daa93a06a689ca75cb",
         "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "timer",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Mijick/Timer/",
+      "state" : {
+        "revision" : "342371c33c3f084d82a4818447ba77d858064c85",
+        "version" : "2.0.0"
       }
     }
   ],
