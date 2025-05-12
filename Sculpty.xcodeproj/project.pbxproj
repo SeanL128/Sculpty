@@ -7,12 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9D373ABC2D908C87007F258D /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D373ABB2D908C87007F258D /* MijickTimer */; };
 		9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */ = {isa = PBXBuildFile; productRef = 9D498FEE2D62F658004457DB /* SwiftUICharts */; };
 		9D498FF22D62F672004457DB /* Neumorphic in Frameworks */ = {isa = PBXBuildFile; productRef = 9D498FF12D62F672004457DB /* Neumorphic */; };
-		9DBCC5772D618EC500F6821C /* Charts in Frameworks */ = {isa = PBXBuildFile; productRef = 9DBCC5762D618EC500F6821C /* Charts */; };
-		9DBCC57D2D61B11C00F6821C /* MijickPopups in Frameworks */ = {isa = PBXBuildFile; productRef = 9DBCC57C2D61B11C00F6821C /* MijickPopups */; };
-		9DFDC4152D7561C800C15FDA /* Noise in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFDC4142D7561C800C15FDA /* Noise */; };
+		9D4E41882DCFC3EC00F901C4 /* BRHSegmentedControl in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41872DCFC3EC00F901C4 /* BRHSegmentedControl */; };
+		9D4E418E2DCFC44E00F901C4 /* Neumorphic in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E418D2DCFC44E00F901C4 /* Neumorphic */; };
+		9D4E41912DCFC4E300F901C4 /* MijickPopups in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41902DCFC4E300F901C4 /* MijickPopups */; };
+		9D4E41942DCFC51600F901C4 /* Charts in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41932DCFC51600F901C4 /* Charts */; };
+		9D4E41962DCFC57E00F901C4 /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41952DCFC57E00F901C4 /* MijickTimer */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -87,12 +88,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9D4E418E2DCFC44E00F901C4 /* Neumorphic in Frameworks */,
+				9D4E41942DCFC51600F901C4 /* Charts in Frameworks */,
+				9D4E41912DCFC4E300F901C4 /* MijickPopups in Frameworks */,
+				9D4E41882DCFC3EC00F901C4 /* BRHSegmentedControl in Frameworks */,
+				9D4E41962DCFC57E00F901C4 /* MijickTimer in Frameworks */,
 				9D498FF22D62F672004457DB /* Neumorphic in Frameworks */,
-				9D373ABC2D908C87007F258D /* MijickTimer in Frameworks */,
-				9DFDC4152D7561C800C15FDA /* Noise in Frameworks */,
 				9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */,
-				9DBCC5772D618EC500F6821C /* Charts in Frameworks */,
-				9DBCC57D2D61B11C00F6821C /* MijickPopups in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -154,12 +156,13 @@
 			);
 			name = Sculpty;
 			packageProductDependencies = (
-				9DBCC5762D618EC500F6821C /* Charts */,
-				9DBCC57C2D61B11C00F6821C /* MijickPopups */,
 				9D498FEE2D62F658004457DB /* SwiftUICharts */,
 				9D498FF12D62F672004457DB /* Neumorphic */,
-				9DFDC4142D7561C800C15FDA /* Noise */,
-				9D373ABB2D908C87007F258D /* MijickTimer */,
+				9D4E41872DCFC3EC00F901C4 /* BRHSegmentedControl */,
+				9D4E418D2DCFC44E00F901C4 /* Neumorphic */,
+				9D4E41902DCFC4E300F901C4 /* MijickPopups */,
+				9D4E41932DCFC51600F901C4 /* Charts */,
+				9D4E41952DCFC57E00F901C4 /* MijickTimer */,
 			);
 			productName = WorkoutTracker;
 			productReference = 9D80B11C2D34698C00F97B5E /* Sculpty.app */;
@@ -244,12 +247,12 @@
 			mainGroup = 9D80B1132D34698C00F97B5E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				9DBCC5752D618EC500F6821C /* XCRemoteSwiftPackageReference "swiftui-charts" */,
-				9DBCC57B2D61B11C00F6821C /* XCRemoteSwiftPackageReference "Popups" */,
-				9D498FED2D62F658004457DB /* XCLocalSwiftPackageReference "../Packages/ChartView-master" */,
-				9D498FF02D62F672004457DB /* XCLocalSwiftPackageReference "../Packages/neumorphic" */,
-				9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */,
-				9D373ABA2D908C87007F258D /* XCRemoteSwiftPackageReference "Timer" */,
+				9D4E41862DCFC3EC00F901C4 /* XCRemoteSwiftPackageReference "brh-segmented-control" */,
+				9D4E418A2DCFC41000F901C4 /* XCRemoteSwiftPackageReference "ChartView" */,
+				9D4E418B2DCFC42200F901C4 /* XCRemoteSwiftPackageReference "Timer" */,
+				9D4E418C2DCFC44E00F901C4 /* XCLocalSwiftPackageReference "../Packages/neumorphic" */,
+				9D4E418F2DCFC4E300F901C4 /* XCRemoteSwiftPackageReference "Popups" */,
+				9D4E41922DCFC51600F901C4 /* XCRemoteSwiftPackageReference "swiftui-charts" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D80B11D2D34698C00F97B5E /* Products */;
@@ -464,7 +467,7 @@
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UIStatusBarStyle = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -502,7 +505,7 @@
 				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UIStatusBarStyle = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -634,18 +637,30 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		9D498FED2D62F658004457DB /* XCLocalSwiftPackageReference "../Packages/ChartView-master" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "../Packages/ChartView-master";
-		};
-		9D498FF02D62F672004457DB /* XCLocalSwiftPackageReference "../Packages/neumorphic" */ = {
+		9D4E418C2DCFC44E00F901C4 /* XCLocalSwiftPackageReference "../Packages/neumorphic" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../Packages/neumorphic;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		9D373ABA2D908C87007F258D /* XCRemoteSwiftPackageReference "Timer" */ = {
+		9D4E41862DCFC3EC00F901C4 /* XCRemoteSwiftPackageReference "brh-segmented-control" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bradhowes/brh-segmented-control?tab=readme-ov-file";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.4;
+			};
+		};
+		9D4E418A2DCFC41000F901C4 /* XCRemoteSwiftPackageReference "ChartView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppPear/ChartView";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.5.5;
+			};
+		};
+		9D4E418B2DCFC42200F901C4 /* XCRemoteSwiftPackageReference "Timer" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mijick/Timer/";
 			requirement = {
@@ -653,15 +668,7 @@
 				minimumVersion = 2.0.0;
 			};
 		};
-		9DBCC5752D618EC500F6821C /* XCRemoteSwiftPackageReference "swiftui-charts" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/spacenation/swiftui-charts";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.1.0;
-			};
-		};
-		9DBCC57B2D61B11C00F6821C /* XCRemoteSwiftPackageReference "Popups" */ = {
+		9D4E418F2DCFC4E300F901C4 /* XCRemoteSwiftPackageReference "Popups" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mijick/Popups?tab=readme-ov-file";
 			requirement = {
@@ -669,9 +676,9 @@
 				minimumVersion = 4.0.1;
 			};
 		};
-		9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */ = {
+		9D4E41922DCFC51600F901C4 /* XCRemoteSwiftPackageReference "swiftui-charts" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/tayloraswift/swift-noise";
+			repositoryURL = "https://github.com/spacenation/swiftui-charts";
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 1.1.0;
@@ -680,11 +687,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9D373ABB2D908C87007F258D /* MijickTimer */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 9D373ABA2D908C87007F258D /* XCRemoteSwiftPackageReference "Timer" */;
-			productName = MijickTimer;
-		};
 		9D498FEE2D62F658004457DB /* SwiftUICharts */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = SwiftUICharts;
@@ -693,20 +695,29 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = Neumorphic;
 		};
-		9DBCC5762D618EC500F6821C /* Charts */ = {
+		9D4E41872DCFC3EC00F901C4 /* BRHSegmentedControl */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9DBCC5752D618EC500F6821C /* XCRemoteSwiftPackageReference "swiftui-charts" */;
-			productName = Charts;
+			package = 9D4E41862DCFC3EC00F901C4 /* XCRemoteSwiftPackageReference "brh-segmented-control" */;
+			productName = BRHSegmentedControl;
 		};
-		9DBCC57C2D61B11C00F6821C /* MijickPopups */ = {
+		9D4E418D2DCFC44E00F901C4 /* Neumorphic */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9DBCC57B2D61B11C00F6821C /* XCRemoteSwiftPackageReference "Popups" */;
+			productName = Neumorphic;
+		};
+		9D4E41902DCFC4E300F901C4 /* MijickPopups */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9D4E418F2DCFC4E300F901C4 /* XCRemoteSwiftPackageReference "Popups" */;
 			productName = MijickPopups;
 		};
-		9DFDC4142D7561C800C15FDA /* Noise */ = {
+		9D4E41932DCFC51600F901C4 /* Charts */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9DFDC4132D7561C800C15FDA /* XCRemoteSwiftPackageReference "swift-noise" */;
-			productName = Noise;
+			package = 9D4E41922DCFC51600F901C4 /* XCRemoteSwiftPackageReference "swiftui-charts" */;
+			productName = Charts;
+		};
+		9D4E41952DCFC57E00F901C4 /* MijickTimer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9D4E418B2DCFC42200F901C4 /* XCRemoteSwiftPackageReference "Timer" */;
+			productName = MijickTimer;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
