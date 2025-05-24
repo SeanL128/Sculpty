@@ -1,5 +1,5 @@
 {
-  "originHash" : "f9acf6a6fc8e6f0c3f04c03e6fa1e83dd4611f52a3d594d3a32959b8e778f642",
+  "originHash" : "d2d45a6ecd9fc05ee20c114ec11bc01640ec848317bfcc4a4991e65c1e78d29f",
   "pins" : [
     {
       "identity" : "brh-segmented-control?tab=readme-ov-file",
@@ -26,24 +26,6 @@
       "state" : {
         "revision" : "62457a91042e8ef68615fd8d2d27eb8240d2cd5b",
         "version" : "4.0.1"
-      }
-    },
-    {
-      "identity" : "swiftui-charts",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/spacenation/swiftui-charts",
-      "state" : {
-        "revision" : "b044e7eb04d0026490eecb115f4fc07197dad942",
-        "version" : "1.1.0"
-      }
-    },
-    {
-      "identity" : "swiftui-shapes",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/spacenation/swiftui-shapes.git",
-      "state" : {
-        "revision" : "c58b15c37eae9bd20525c6daa93a06a689ca75cb",
-        "version" : "1.1.0"
       }
     },
     {
