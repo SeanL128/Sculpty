@@ -57,8 +57,8 @@ struct MenuPopup: CenterPopup {
                                         .font(Font.system(size: 16))
                                 }
                             }
-                            .textColor()
                         }
+                        .textColor()
                     }
                 }
             }
