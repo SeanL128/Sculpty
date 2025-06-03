@@ -1,5 +1,5 @@
 {
-  "originHash" : "d2d45a6ecd9fc05ee20c114ec11bc01640ec848317bfcc4a4991e65c1e78d29f",
+  "originHash" : "134c11929554d54b66c5a87a47c23fe3b0ce7ab827fac76a99c3ea3ac889c636",
   "pins" : [
     {
       "identity" : "brh-segmented-control?tab=readme-ov-file",
@@ -8,15 +8,6 @@
       "state" : {
         "revision" : "67e63341bcf90f827ae7c53a3b550834a74843f5",
         "version" : "1.0.4"
-      }
-    },
-    {
-      "identity" : "chartview",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/AppPear/ChartView",
-      "state" : {
-        "revision" : "9115a992c91fa19cbb4f2241084240d38654a1fc",
-        "version" : "1.5.5"
       }
     },
     {

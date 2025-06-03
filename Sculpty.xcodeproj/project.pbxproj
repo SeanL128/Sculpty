@@ -7,10 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */ = {isa = PBXBuildFile; productRef = 9D498FEE2D62F658004457DB /* SwiftUICharts */; };
-		9D4E41882DCFC3EC00F901C4 /* BRHSegmentedControl in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41872DCFC3EC00F901C4 /* BRHSegmentedControl */; };
-		9D4E41912DCFC4E300F901C4 /* MijickPopups in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41902DCFC4E300F901C4 /* MijickPopups */; };
-		9D4E41962DCFC57E00F901C4 /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4E41952DCFC57E00F901C4 /* MijickTimer */; };
+		9D4492852DEBF7590085E725 /* MijickPopups in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4492842DEBF7590085E725 /* MijickPopups */; };
+		9D4492882DEBF7660085E725 /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4492872DEBF7660085E725 /* MijickTimer */; };
+		9D44928B2DEBF7710085E725 /* BRHSegmentedControl in Frameworks */ = {isa = PBXBuildFile; productRef = 9D44928A2DEBF7710085E725 /* BRHSegmentedControl */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -85,10 +84,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9D4E41912DCFC4E300F901C4 /* MijickPopups in Frameworks */,
-				9D4E41882DCFC3EC00F901C4 /* BRHSegmentedControl in Frameworks */,
-				9D4E41962DCFC57E00F901C4 /* MijickTimer in Frameworks */,
-				9D498FEF2D62F658004457DB /* SwiftUICharts in Frameworks */,
+				9D44928B2DEBF7710085E725 /* BRHSegmentedControl in Frameworks */,
+				9D4492852DEBF7590085E725 /* MijickPopups in Frameworks */,
+				9D4492882DEBF7660085E725 /* MijickTimer in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -150,10 +148,9 @@
 			);
 			name = Sculpty;
 			packageProductDependencies = (
-				9D498FEE2D62F658004457DB /* SwiftUICharts */,
-				9D4E41872DCFC3EC00F901C4 /* BRHSegmentedControl */,
-				9D4E41902DCFC4E300F901C4 /* MijickPopups */,
-				9D4E41952DCFC57E00F901C4 /* MijickTimer */,
+				9D4492842DEBF7590085E725 /* MijickPopups */,
+				9D4492872DEBF7660085E725 /* MijickTimer */,
+				9D44928A2DEBF7710085E725 /* BRHSegmentedControl */,
 			);
 			productName = WorkoutTracker;
 			productReference = 9D80B11C2D34698C00F97B5E /* Sculpty.app */;
@@ -238,10 +235,9 @@
 			mainGroup = 9D80B1132D34698C00F97B5E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				9D4E41862DCFC3EC00F901C4 /* XCRemoteSwiftPackageReference "brh-segmented-control" */,
-				9D4E418A2DCFC41000F901C4 /* XCRemoteSwiftPackageReference "ChartView" */,
-				9D4E418B2DCFC42200F901C4 /* XCRemoteSwiftPackageReference "Timer" */,
-				9D4E418F2DCFC4E300F901C4 /* XCRemoteSwiftPackageReference "Popups" */,
+				9D4492832DEBF7590085E725 /* XCRemoteSwiftPackageReference "Popups" */,
+				9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */,
+				9D4492892DEBF7710085E725 /* XCRemoteSwiftPackageReference "brh-segmented-control" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D80B11D2D34698C00F97B5E /* Products */;
@@ -441,10 +437,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -463,7 +459,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.1;
+				MARKETING_VERSION = 0.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -481,10 +477,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -503,7 +499,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.1;
+				MARKETING_VERSION = 0.2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -630,31 +626,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		9D4E41862DCFC3EC00F901C4 /* XCRemoteSwiftPackageReference "brh-segmented-control" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/bradhowes/brh-segmented-control?tab=readme-ov-file";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.4;
-			};
-		};
-		9D4E418A2DCFC41000F901C4 /* XCRemoteSwiftPackageReference "ChartView" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/AppPear/ChartView";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.5.5;
-			};
-		};
-		9D4E418B2DCFC42200F901C4 /* XCRemoteSwiftPackageReference "Timer" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Mijick/Timer/";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
-			};
-		};
-		9D4E418F2DCFC4E300F901C4 /* XCRemoteSwiftPackageReference "Popups" */ = {
+		9D4492832DEBF7590085E725 /* XCRemoteSwiftPackageReference "Popups" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mijick/Popups?tab=readme-ov-file";
 			requirement = {
@@ -662,27 +634,39 @@
 				minimumVersion = 4.0.1;
 			};
 		};
+		9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Mijick/Timer/";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+		9D4492892DEBF7710085E725 /* XCRemoteSwiftPackageReference "brh-segmented-control" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bradhowes/brh-segmented-control?tab=readme-ov-file";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.4;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9D498FEE2D62F658004457DB /* SwiftUICharts */ = {
+		9D4492842DEBF7590085E725 /* MijickPopups */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = SwiftUICharts;
-		};
-		9D4E41872DCFC3EC00F901C4 /* BRHSegmentedControl */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 9D4E41862DCFC3EC00F901C4 /* XCRemoteSwiftPackageReference "brh-segmented-control" */;
-			productName = BRHSegmentedControl;
-		};
-		9D4E41902DCFC4E300F901C4 /* MijickPopups */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 9D4E418F2DCFC4E300F901C4 /* XCRemoteSwiftPackageReference "Popups" */;
+			package = 9D4492832DEBF7590085E725 /* XCRemoteSwiftPackageReference "Popups" */;
 			productName = MijickPopups;
 		};
-		9D4E41952DCFC57E00F901C4 /* MijickTimer */ = {
+		9D4492872DEBF7660085E725 /* MijickTimer */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9D4E418B2DCFC42200F901C4 /* XCRemoteSwiftPackageReference "Timer" */;
+			package = 9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */;
 			productName = MijickTimer;
+		};
+		9D44928A2DEBF7710085E725 /* BRHSegmentedControl */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9D4492892DEBF7710085E725 /* XCRemoteSwiftPackageReference "brh-segmented-control" */;
+			productName = BRHSegmentedControl;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
