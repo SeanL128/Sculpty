@@ -1,10 +1,10 @@
 {
-  "originHash" : "134c11929554d54b66c5a87a47c23fe3b0ce7ab827fac76a99c3ea3ac889c636",
+  "originHash" : "6f881e9527d51c53239527d5653b4da541935a918f1068b82c97cdd465baee3e",
   "pins" : [
     {
-      "identity" : "brh-segmented-control?tab=readme-ov-file",
+      "identity" : "brh-segmented-control?tab=mit-1-ov-file",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/bradhowes/brh-segmented-control?tab=readme-ov-file",
+      "location" : "https://github.com/bradhowes/brh-segmented-control?tab=MIT-1-ov-file",
       "state" : {
         "revision" : "67e63341bcf90f827ae7c53a3b550834a74843f5",
         "version" : "1.0.4"
