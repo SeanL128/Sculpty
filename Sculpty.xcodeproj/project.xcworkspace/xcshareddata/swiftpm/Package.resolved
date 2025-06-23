@@ -1,5 +1,5 @@
 {
-  "originHash" : "6f881e9527d51c53239527d5653b4da541935a918f1068b82c97cdd465baee3e",
+  "originHash" : "8a85f122d0d1c4b0e15f67befbd6503ea8c8b5b86136bd29dfe396735c50f8ab",
   "pins" : [
     {
       "identity" : "brh-segmented-control?tab=mit-1-ov-file",
@@ -8,15 +8,6 @@
       "state" : {
         "revision" : "67e63341bcf90f827ae7c53a3b550834a74843f5",
         "version" : "1.0.4"
-      }
-    },
-    {
-      "identity" : "popups?tab=readme-ov-file",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Mijick/Popups?tab=readme-ov-file",
-      "state" : {
-        "revision" : "62457a91042e8ef68615fd8d2d27eb8240d2cd5b",
-        "version" : "4.0.1"
       }
     },
     {

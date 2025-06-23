@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9D4492852DEBF7590085E725 /* MijickPopups in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4492842DEBF7590085E725 /* MijickPopups */; };
 		9D4492882DEBF7660085E725 /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4492872DEBF7660085E725 /* MijickTimer */; };
 		9DB3EC102DF4AE7D004721EF /* BRHSegmentedControl in Frameworks */ = {isa = PBXBuildFile; productRef = 9DB3EC0F2DF4AE7D004721EF /* BRHSegmentedControl */; };
 /* End PBXBuildFile section */
@@ -85,7 +84,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				9DB3EC102DF4AE7D004721EF /* BRHSegmentedControl in Frameworks */,
-				9D4492852DEBF7590085E725 /* MijickPopups in Frameworks */,
 				9D4492882DEBF7660085E725 /* MijickTimer in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -148,7 +146,6 @@
 			);
 			name = Sculpty;
 			packageProductDependencies = (
-				9D4492842DEBF7590085E725 /* MijickPopups */,
 				9D4492872DEBF7660085E725 /* MijickTimer */,
 				9DB3EC0F2DF4AE7D004721EF /* BRHSegmentedControl */,
 			);
@@ -235,7 +232,6 @@
 			mainGroup = 9D80B1132D34698C00F97B5E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				9D4492832DEBF7590085E725 /* XCRemoteSwiftPackageReference "Popups" */,
 				9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */,
 				9DB3EC0E2DF4AE7D004721EF /* XCRemoteSwiftPackageReference "brh-segmented-control" */,
 			);
@@ -440,7 +436,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 6;
+				CURRENT_PROJECT_VERSION = 7;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -459,7 +455,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.3.0;
+				MARKETING_VERSION = 0.3.1;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -480,7 +476,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 6;
+				CURRENT_PROJECT_VERSION = 7;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -499,7 +495,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.3.0;
+				MARKETING_VERSION = 0.3.1;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -626,14 +622,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		9D4492832DEBF7590085E725 /* XCRemoteSwiftPackageReference "Popups" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Mijick/Popups?tab=readme-ov-file";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 4.0.1;
-			};
-		};
 		9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Mijick/Timer/";
@@ -653,11 +641,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9D4492842DEBF7590085E725 /* MijickPopups */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 9D4492832DEBF7590085E725 /* XCRemoteSwiftPackageReference "Popups" */;
-			productName = MijickPopups;
-		};
 		9D4492872DEBF7660085E725 /* MijickTimer */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */;
