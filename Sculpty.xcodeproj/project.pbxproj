@@ -7,8 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		9D4492882DEBF7660085E725 /* MijickTimer in Frameworks */ = {isa = PBXBuildFile; productRef = 9D4492872DEBF7660085E725 /* MijickTimer */; };
-		9DB3EC102DF4AE7D004721EF /* BRHSegmentedControl in Frameworks */ = {isa = PBXBuildFile; productRef = 9DB3EC0F2DF4AE7D004721EF /* BRHSegmentedControl */; };
+		9D39BDE22E1797D7005982C8 /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,8 +82,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9DB3EC102DF4AE7D004721EF /* BRHSegmentedControl in Frameworks */,
-				9D4492882DEBF7660085E725 /* MijickTimer in Frameworks */,
+				9D39BDE22E1797D7005982C8 /* IQKeyboardManagerSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -140,14 +138,14 @@
 			buildRules = (
 			);
 			dependencies = (
+				9DAD65B02E17A53700983E5E /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				9D80B11E2D34698C00F97B5E /* Sculpty */,
 			);
 			name = Sculpty;
 			packageProductDependencies = (
-				9D4492872DEBF7660085E725 /* MijickTimer */,
-				9DB3EC0F2DF4AE7D004721EF /* BRHSegmentedControl */,
+				9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */,
 			);
 			productName = WorkoutTracker;
 			productReference = 9D80B11C2D34698C00F97B5E /* Sculpty.app */;
@@ -232,8 +230,8 @@
 			mainGroup = 9D80B1132D34698C00F97B5E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */,
-				9DB3EC0E2DF4AE7D004721EF /* XCRemoteSwiftPackageReference "brh-segmented-control" */,
+				9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
+				9DAD65AE2E17A4FA00983E5E /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D80B11D2D34698C00F97B5E /* Products */;
@@ -305,6 +303,10 @@
 			isa = PBXTargetDependency;
 			target = 9D80B11B2D34698C00F97B5E /* Sculpty */;
 			targetProxy = 9D80B1372D34698D00F97B5E /* PBXContainerItemProxy */;
+		};
+		9DAD65B02E17A53700983E5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 9DAD65AF2E17A53700983E5E /* SwiftLintBuildToolPlugin */;
 		};
 /* End PBXTargetDependency section */
 
@@ -436,7 +438,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -455,7 +457,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.3.3;
+				MARKETING_VERSION = 0.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -476,7 +478,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 9;
+				CURRENT_PROJECT_VERSION = 10;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -495,7 +497,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.3.3;
+				MARKETING_VERSION = 0.4.0;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -622,34 +624,34 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */ = {
+		9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Mijick/Timer/";
+			repositoryURL = "https://github.com/hackiftekhar/IQKeyboardManager";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
+				minimumVersion = 8.0.1;
 			};
 		};
-		9DB3EC0E2DF4AE7D004721EF /* XCRemoteSwiftPackageReference "brh-segmented-control" */ = {
+		9DAD65AE2E17A4FA00983E5E /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/bradhowes/brh-segmented-control?tab=MIT-1-ov-file";
+			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.4;
+				minimumVersion = 0.59.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9D4492872DEBF7660085E725 /* MijickTimer */ = {
+		9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9D4492862DEBF7660085E725 /* XCRemoteSwiftPackageReference "Timer" */;
-			productName = MijickTimer;
+			package = 9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
+			productName = IQKeyboardManagerSwift;
 		};
-		9DB3EC0F2DF4AE7D004721EF /* BRHSegmentedControl */ = {
+		9DAD65AF2E17A53700983E5E /* SwiftLintBuildToolPlugin */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9DB3EC0E2DF4AE7D004721EF /* XCRemoteSwiftPackageReference "brh-segmented-control" */;
-			productName = BRHSegmentedControl;
+			package = 9DAD65AE2E17A4FA00983E5E /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */;
+			productName = "plugin:SwiftLintBuildToolPlugin";
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
