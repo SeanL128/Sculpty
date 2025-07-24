@@ -7,10 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		9D1978C92E2ABC3A003739E7 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D1978A72E2AB603003739E7 /* WidgetKit.framework */; };
+		9D1978CA2E2ABC3A003739E7 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D1978A92E2AB604003739E7 /* SwiftUI.framework */; };
+		9D1978DB2E2ABC3B003739E7 /* WorkoutWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9D1978C82E2ABC3A003739E7 /* WorkoutWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		9D39BDE22E1797D7005982C8 /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		9D1978D92E2ABC3B003739E7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9D80B1142D34698C00F97B5E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9D1978C72E2ABC3A003739E7;
+			remoteInfo = WorkoutWidgetsExtension;
+		};
 		9D80B12D2D34698D00F97B5E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 9D80B1142D34698C00F97B5E /* Project object */;
@@ -28,6 +38,17 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		9D1978C02E2AB605003739E7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9D1978DB2E2ABC3B003739E7 /* WorkoutWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9DBCC3EF2D601B9000F6821C /* Embed Frameworks */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -41,12 +62,41 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		9D1978A72E2AB603003739E7 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		9D1978A92E2AB604003739E7 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		9D1978C82E2ABC3A003739E7 /* WorkoutWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WorkoutWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D80B11C2D34698C00F97B5E /* Sculpty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sculpty.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D80B12C2D34698D00F97B5E /* SculptyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SculptyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D80B1362D34698D00F97B5E /* SculptyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SculptyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9D1978DF2E2ABC3B003739E7 /* Exceptions for "WorkoutWidgets" folder in "WorkoutWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 9D1978C72E2ABC3A003739E7 /* WorkoutWidgetsExtension */;
+		};
+		9D1978E32E2ABC61003739E7 /* Exceptions for "WorkoutWidgets" folder in "Sculpty" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Other/WorkoutActivityAttributes.swift,
+			);
+			target = 9D80B11B2D34698C00F97B5E /* Sculpty */;
+		};
+		9D1979022E2B3D1F003739E7 /* Exceptions for "Sculpty" folder in "WorkoutWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Other/Enums/FontWeight.swift,
+				"Other/Fonts/BebasNeue-Regular.ttf",
+				"Other/Fonts/IBMPlexMono-Regular.ttf",
+				"Other/Fonts/Oswald-Bold.ttf",
+				"Other/Fonts/PublicSans-Bold.ttf",
+				"Other/Fonts/PublicSans-Regular.ttf",
+			);
+			target = 9D1978C72E2ABC3A003739E7 /* WorkoutWidgetsExtension */;
+		};
 		9DF8D0912D57041F00352FB0 /* Exceptions for "Sculpty" folder in "Sculpty" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -57,10 +107,20 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		9D1978CB2E2ABC3A003739E7 /* WorkoutWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9D1978E32E2ABC61003739E7 /* Exceptions for "WorkoutWidgets" folder in "Sculpty" target */,
+				9D1978DF2E2ABC3B003739E7 /* Exceptions for "WorkoutWidgets" folder in "WorkoutWidgetsExtension" target */,
+			);
+			path = WorkoutWidgets;
+			sourceTree = "<group>";
+		};
 		9D80B11E2D34698C00F97B5E /* Sculpty */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				9DF8D0912D57041F00352FB0 /* Exceptions for "Sculpty" folder in "Sculpty" target */,
+				9D1979022E2B3D1F003739E7 /* Exceptions for "Sculpty" folder in "WorkoutWidgetsExtension" target */,
 			);
 			path = Sculpty;
 			sourceTree = "<group>";
@@ -78,6 +138,15 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		9D1978C52E2ABC3A003739E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9D1978CA2E2ABC3A003739E7 /* SwiftUI.framework in Frameworks */,
+				9D1978C92E2ABC3A003739E7 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9D80B1192D34698C00F97B5E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -103,12 +172,23 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		9D1978A62E2AB603003739E7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9D1978A72E2AB603003739E7 /* WidgetKit.framework */,
+				9D1978A92E2AB604003739E7 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		9D80B1132D34698C00F97B5E = {
 			isa = PBXGroup;
 			children = (
 				9D80B11E2D34698C00F97B5E /* Sculpty */,
 				9D80B12F2D34698D00F97B5E /* SculptyTests */,
 				9D80B1392D34698D00F97B5E /* SculptyUITests */,
+				9D1978CB2E2ABC3A003739E7 /* WorkoutWidgets */,
+				9D1978A62E2AB603003739E7 /* Frameworks */,
 				9D80B11D2D34698C00F97B5E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -119,6 +199,7 @@
 				9D80B11C2D34698C00F97B5E /* Sculpty.app */,
 				9D80B12C2D34698D00F97B5E /* SculptyTests.xctest */,
 				9D80B1362D34698D00F97B5E /* SculptyUITests.xctest */,
+				9D1978C82E2ABC3A003739E7 /* WorkoutWidgetsExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -126,6 +207,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		9D1978C72E2ABC3A003739E7 /* WorkoutWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9D1978DC2E2ABC3B003739E7 /* Build configuration list for PBXNativeTarget "WorkoutWidgetsExtension" */;
+			buildPhases = (
+				9D1978C42E2ABC3A003739E7 /* Sources */,
+				9D1978C52E2ABC3A003739E7 /* Frameworks */,
+				9D1978C62E2ABC3A003739E7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9D1978CB2E2ABC3A003739E7 /* WorkoutWidgets */,
+			);
+			name = WorkoutWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = WorkoutWidgetsExtension;
+			productReference = 9D1978C82E2ABC3A003739E7 /* WorkoutWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		9D80B11B2D34698C00F97B5E /* Sculpty */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9D80B1402D34698D00F97B5E /* Build configuration list for PBXNativeTarget "Sculpty" */;
@@ -134,11 +237,13 @@
 				9D80B1192D34698C00F97B5E /* Frameworks */,
 				9D80B11A2D34698C00F97B5E /* Resources */,
 				9DBCC3EF2D601B9000F6821C /* Embed Frameworks */,
+				9D1978C02E2AB605003739E7 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				9DAD65B02E17A53700983E5E /* PBXTargetDependency */,
+				9D1978DA2E2ABC3B003739E7 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				9D80B11E2D34698C00F97B5E /* Sculpty */,
@@ -207,6 +312,9 @@
 				LastSwiftUpdateCheck = 1620;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
+					9D1978C72E2ABC3A003739E7 = {
+						CreatedOnToolsVersion = 16.2;
+					};
 					9D80B11B2D34698C00F97B5E = {
 						CreatedOnToolsVersion = 16.2;
 					};
@@ -241,11 +349,19 @@
 				9D80B11B2D34698C00F97B5E /* Sculpty */,
 				9D80B12B2D34698D00F97B5E /* SculptyTests */,
 				9D80B1352D34698D00F97B5E /* SculptyUITests */,
+				9D1978C72E2ABC3A003739E7 /* WorkoutWidgetsExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		9D1978C62E2ABC3A003739E7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9D80B11A2D34698C00F97B5E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -270,6 +386,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		9D1978C42E2ABC3A003739E7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9D80B1182D34698C00F97B5E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -294,6 +417,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		9D1978DA2E2ABC3B003739E7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9D1978C72E2ABC3A003739E7 /* WorkoutWidgetsExtension */;
+			targetProxy = 9D1978D92E2ABC3B003739E7 /* PBXContainerItemProxy */;
+		};
 		9D80B12E2D34698D00F97B5E /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 9D80B11B2D34698C00F97B5E /* Sculpty */;
@@ -311,6 +439,60 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		9D1978DD2E2ABC3B003739E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEVELOPMENT_TEAM = T28WF8V5C2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorkoutWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WorkoutWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.4.2;
+				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp.WorkoutWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9D1978DE2E2ABC3B003739E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEVELOPMENT_TEAM = T28WF8V5C2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorkoutWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WorkoutWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.4.2;
+				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp.WorkoutWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		9D80B13E2D34698D00F97B5E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -438,7 +620,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 12;
+				CURRENT_PROJECT_VERSION = 13;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -457,7 +639,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.4.2;
+				MARKETING_VERSION = 0.4.3;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -478,7 +660,7 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 12;
+				CURRENT_PROJECT_VERSION = 13;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
 				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
@@ -497,7 +679,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.4.2;
+				MARKETING_VERSION = 0.4.3;
 				PRODUCT_BUNDLE_IDENTIFIER = app.sculpty.SculptyApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -585,6 +767,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		9D1978DC2E2ABC3B003739E7 /* Build configuration list for PBXNativeTarget "WorkoutWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D1978DD2E2ABC3B003739E7 /* Debug */,
+				9D1978DE2E2ABC3B003739E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		9D80B1172D34698C00F97B5E /* Build configuration list for PBXProject "Sculpty" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
