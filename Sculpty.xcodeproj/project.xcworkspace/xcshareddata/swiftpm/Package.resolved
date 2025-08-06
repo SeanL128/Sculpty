@@ -1,5 +1,5 @@
 {
-  "originHash" : "6bb2df1409a2b6fe8eb100ddeb3fcb2a1a04697d955d9a2d922994733df13417",
+  "originHash" : "f1264557a62124830c38c15b671a8e6e5c20540d171ebc9350d803dd7b409ec1",
   "pins" : [
     {
       "identity" : "iqkeyboardcore",
@@ -80,15 +80,6 @@
       "state" : {
         "revision" : "04f2fd18cc9404a0a0917265a449002674f24ec9",
         "version" : "4.5.2"
-      }
-    },
-    {
-      "identity" : "swiftlintplugins",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/SimplyDanny/SwiftLintPlugins",
-      "state" : {
-        "revision" : "8545ddf4de043e6f2051c5cf204f39ef778ebf6b",
-        "version" : "0.59.1"
       }
     }
   ],

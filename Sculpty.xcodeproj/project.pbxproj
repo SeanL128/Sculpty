@@ -294,7 +294,6 @@
 			buildRules = (
 			);
 			dependencies = (
-				9DAD65B02E17A53700983E5E /* PBXTargetDependency */,
 				9D7AE9442E41D4A2008347A1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
@@ -393,7 +392,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
-				9DAD65AE2E17A4FA00983E5E /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
 				9DFA62DC2E3EAF25001A0D11 /* XCRemoteSwiftPackageReference "lottie-spm" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -486,10 +484,6 @@
 			isa = PBXTargetDependency;
 			target = 9D80B11B2D34698C00F97B5E /* Sculpty */;
 			targetProxy = 9D80B1372D34698D00F97B5E /* PBXContainerItemProxy */;
-		};
-		9DAD65B02E17A53700983E5E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			productRef = 9DAD65AF2E17A53700983E5E /* SwiftLintBuildToolPlugin */;
 		};
 /* End PBXTargetDependency section */
 
@@ -902,14 +896,6 @@
 				minimumVersion = 8.0.1;
 			};
 		};
-		9DAD65AE2E17A4FA00983E5E /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.59.1;
-			};
-		};
 		9DFA62DC2E3EAF25001A0D11 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/airbnb/lottie-spm.git";
@@ -925,11 +911,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
 			productName = IQKeyboardManagerSwift;
-		};
-		9DAD65AF2E17A53700983E5E /* SwiftLintBuildToolPlugin */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 9DAD65AE2E17A4FA00983E5E /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */;
-			productName = "plugin:SwiftLintBuildToolPlugin";
 		};
 		9DFA62DD2E3EAF25001A0D11 /* Lottie */ = {
 			isa = XCSwiftPackageProductDependency;
