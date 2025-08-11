@@ -8,11 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		9D0415C12E4534C30030280F /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D0415C02E4534C30030280F /* StoreKit.framework */; };
-		9D39BDE22E1797D7005982C8 /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */; };
 		9D7AE9332E41D4A1008347A1 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D1978A72E2AB603003739E7 /* WidgetKit.framework */; };
 		9D7AE9342E41D4A1008347A1 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9D1978A92E2AB604003739E7 /* SwiftUI.framework */; };
 		9D7AE9452E41D4A2008347A1 /* SculptyWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9D7AE9322E41D4A1008347A1 /* SculptyWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		9DFA62DE2E3EAF25001A0D11 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 9DFA62DD2E3EAF25001A0D11 /* Lottie */; };
+		9D8963672E49B0F300C42E34 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 9D8963662E49B0F300C42E34 /* Lottie */; };
+		9D89636A2E49B10100C42E34 /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9D8963692E49B10100C42E34 /* IQKeyboardManagerSwift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -22,20 +22,6 @@
 			proxyType = 1;
 			remoteGlobalIDString = 9D7AE9312E41D4A1008347A1;
 			remoteInfo = SculptyWidgetsExtension;
-		};
-		9D80B12D2D34698D00F97B5E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 9D80B1142D34698C00F97B5E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 9D80B11B2D34698C00F97B5E;
-			remoteInfo = WorkoutTracker;
-		};
-		9D80B1372D34698D00F97B5E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 9D80B1142D34698C00F97B5E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 9D80B11B2D34698C00F97B5E;
-			remoteInfo = WorkoutTracker;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -70,8 +56,6 @@
 		9D7AE9322E41D4A1008347A1 /* SculptyWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SculptyWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D7AE9C62E428DC1008347A1 /* SculptyWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SculptyWidgetsExtension.entitlements; sourceTree = "<group>"; };
 		9D80B11C2D34698C00F97B5E /* Sculpty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sculpty.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		9D80B12C2D34698D00F97B5E /* SculptyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SculptyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		9D80B1362D34698D00F97B5E /* SculptyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SculptyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -180,16 +164,6 @@
 			path = Sculpty;
 			sourceTree = "<group>";
 		};
-		9D80B12F2D34698D00F97B5E /* SculptyTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SculptyTests;
-			sourceTree = "<group>";
-		};
-		9D80B1392D34698D00F97B5E /* SculptyUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SculptyUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -207,22 +181,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				9D0415C12E4534C30030280F /* StoreKit.framework in Frameworks */,
-				9D39BDE22E1797D7005982C8 /* IQKeyboardManagerSwift in Frameworks */,
-				9DFA62DE2E3EAF25001A0D11 /* Lottie in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9D80B1292D34698D00F97B5E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9D80B1332D34698D00F97B5E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				9D8963672E49B0F300C42E34 /* Lottie in Frameworks */,
+				9D89636A2E49B10100C42E34 /* IQKeyboardManagerSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,8 +203,6 @@
 			isa = PBXGroup;
 			children = (
 				9D80B11E2D34698C00F97B5E /* Sculpty */,
-				9D80B12F2D34698D00F97B5E /* SculptyTests */,
-				9D80B1392D34698D00F97B5E /* SculptyUITests */,
 				9D1978A62E2AB603003739E7 /* Frameworks */,
 				9D80B11D2D34698C00F97B5E /* Products */,
 				9D7AE97E2E4266D6008347A1 /* SculptyWidgets */,
@@ -256,8 +214,6 @@
 			isa = PBXGroup;
 			children = (
 				9D80B11C2D34698C00F97B5E /* Sculpty.app */,
-				9D80B12C2D34698D00F97B5E /* SculptyTests.xctest */,
-				9D80B1362D34698D00F97B5E /* SculptyUITests.xctest */,
 				9D7AE9322E41D4A1008347A1 /* SculptyWidgetsExtension.appex */,
 			);
 			name = Products;
@@ -298,7 +254,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				9D1E5F102E4487DC00DF281B /* PBXTargetDependency */,
+				9DECA8B92E4A372D00063767 /* PBXTargetDependency */,
 				9D7AE9442E41D4A2008347A1 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
@@ -307,58 +263,12 @@
 			);
 			name = Sculpty;
 			packageProductDependencies = (
-				9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */,
-				9DFA62DD2E3EAF25001A0D11 /* Lottie */,
+				9D8963662E49B0F300C42E34 /* Lottie */,
+				9D8963692E49B10100C42E34 /* IQKeyboardManagerSwift */,
 			);
 			productName = WorkoutTracker;
 			productReference = 9D80B11C2D34698C00F97B5E /* Sculpty.app */;
 			productType = "com.apple.product-type.application";
-		};
-		9D80B12B2D34698D00F97B5E /* SculptyTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 9D80B1432D34698D00F97B5E /* Build configuration list for PBXNativeTarget "SculptyTests" */;
-			buildPhases = (
-				9D80B1282D34698D00F97B5E /* Sources */,
-				9D80B1292D34698D00F97B5E /* Frameworks */,
-				9D80B12A2D34698D00F97B5E /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				9D80B12E2D34698D00F97B5E /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				9D80B12F2D34698D00F97B5E /* SculptyTests */,
-			);
-			name = SculptyTests;
-			packageProductDependencies = (
-			);
-			productName = WorkoutTrackerTests;
-			productReference = 9D80B12C2D34698D00F97B5E /* SculptyTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		9D80B1352D34698D00F97B5E /* SculptyUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 9D80B1462D34698D00F97B5E /* Build configuration list for PBXNativeTarget "SculptyUITests" */;
-			buildPhases = (
-				9D80B1322D34698D00F97B5E /* Sources */,
-				9D80B1332D34698D00F97B5E /* Frameworks */,
-				9D80B1342D34698D00F97B5E /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				9D80B1382D34698D00F97B5E /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				9D80B1392D34698D00F97B5E /* SculptyUITests */,
-			);
-			name = SculptyUITests;
-			packageProductDependencies = (
-			);
-			productName = WorkoutTrackerUITests;
-			productReference = 9D80B1362D34698D00F97B5E /* SculptyUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -367,22 +277,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1620;
-				LastUpgradeCheck = 1620;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
 				TargetAttributes = {
 					9D7AE9312E41D4A1008347A1 = {
 						CreatedOnToolsVersion = 16.2;
 					};
 					9D80B11B2D34698C00F97B5E = {
 						CreatedOnToolsVersion = 16.2;
-					};
-					9D80B12B2D34698D00F97B5E = {
-						CreatedOnToolsVersion = 16.2;
-						TestTargetID = 9D80B11B2D34698C00F97B5E;
-					};
-					9D80B1352D34698D00F97B5E = {
-						CreatedOnToolsVersion = 16.2;
-						TestTargetID = 9D80B11B2D34698C00F97B5E;
 					};
 				};
 			};
@@ -396,9 +298,9 @@
 			mainGroup = 9D80B1132D34698C00F97B5E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
-				9DFA62DC2E3EAF25001A0D11 /* XCRemoteSwiftPackageReference "lottie-spm" */,
-				9D1E5CB72E44866400DF281B /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
+				9D8963642E49B0E400C42E34 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
+				9D8963652E49B0F300C42E34 /* XCRemoteSwiftPackageReference "lottie-spm" */,
+				9D8963682E49B10100C42E34 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D80B11D2D34698C00F97B5E /* Products */;
@@ -406,8 +308,6 @@
 			projectRoot = "";
 			targets = (
 				9D80B11B2D34698C00F97B5E /* Sculpty */,
-				9D80B12B2D34698D00F97B5E /* SculptyTests */,
-				9D80B1352D34698D00F97B5E /* SculptyUITests */,
 				9D7AE9312E41D4A1008347A1 /* SculptyWidgetsExtension */,
 			);
 		};
@@ -422,20 +322,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		9D80B11A2D34698C00F97B5E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9D80B12A2D34698D00F97B5E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9D80B1342D34698D00F97B5E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -459,41 +345,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9D80B1282D34698D00F97B5E /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9D80B1322D34698D00F97B5E /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		9D1E5F102E4487DC00DF281B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			productRef = 9D1E5F0F2E4487DC00DF281B /* SwiftLintBuildToolPlugin */;
-		};
 		9D7AE9442E41D4A2008347A1 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 9D7AE9312E41D4A1008347A1 /* SculptyWidgetsExtension */;
 			targetProxy = 9D7AE9432E41D4A2008347A1 /* PBXContainerItemProxy */;
 		};
-		9D80B12E2D34698D00F97B5E /* PBXTargetDependency */ = {
+		9DECA8B92E4A372D00063767 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 9D80B11B2D34698C00F97B5E /* Sculpty */;
-			targetProxy = 9D80B12D2D34698D00F97B5E /* PBXContainerItemProxy */;
-		};
-		9D80B1382D34698D00F97B5E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 9D80B11B2D34698C00F97B5E /* Sculpty */;
-			targetProxy = 9D80B1372D34698D00F97B5E /* PBXContainerItemProxy */;
+			productRef = 9DECA8B82E4A372D00063767 /* SwiftLintBuildToolPlugin */;
 		};
 /* End PBXTargetDependency section */
 
@@ -505,8 +367,7 @@
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_ENTITLEMENTS = SculptyWidgetsExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
-				DEVELOPMENT_TEAM = T28WF8V5C2;
+				CURRENT_PROJECT_VERSION = 4852;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SculptyWidgets/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = SculptyWidgets;
@@ -538,8 +399,7 @@
 				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
 				CODE_SIGN_ENTITLEMENTS = SculptyWidgetsExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
-				DEVELOPMENT_TEAM = T28WF8V5C2;
+				CURRENT_PROJECT_VERSION = 4852;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SculptyWidgets/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = SculptyWidgets;
@@ -599,6 +459,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -662,6 +523,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -691,9 +553,8 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
+				CURRENT_PROJECT_VERSION = 4852;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
-				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Sculpty/Info.plist;
@@ -734,9 +595,8 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = Sculpty/Sculpty.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
+				CURRENT_PROJECT_VERSION = 4852;
 				DEVELOPMENT_ASSET_PATHS = "\"Sculpty/Preview Content\"";
-				DEVELOPMENT_TEAM = T28WF8V5C2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Sculpty/Info.plist;
@@ -766,96 +626,6 @@
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
-		9D80B1442D34698D00F97B5E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
-				DEVELOPMENT_TEAM = YYLK2WJ25Y;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sl.WorkoutTrackerTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sculpty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sculpty";
-			};
-			name = Debug;
-		};
-		9D80B1452D34698D00F97B5E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
-				DEVELOPMENT_TEAM = YYLK2WJ25Y;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sl.WorkoutTrackerTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sculpty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Sculpty";
-			};
-			name = Release;
-		};
-		9D80B1472D34698D00F97B5E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
-				DEVELOPMENT_TEAM = YYLK2WJ25Y;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sl.WorkoutTrackerUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_TARGET_NAME = WorkoutTracker;
-			};
-			name = Debug;
-		};
-		9D80B1482D34698D00F97B5E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 182;
-				DEVELOPMENT_TEAM = YYLK2WJ25Y;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = sl.WorkoutTrackerUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_TARGET_NAME = WorkoutTracker;
 			};
 			name = Release;
 		};
@@ -889,28 +659,10 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9D80B1432D34698D00F97B5E /* Build configuration list for PBXNativeTarget "SculptyTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				9D80B1442D34698D00F97B5E /* Debug */,
-				9D80B1452D34698D00F97B5E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9D80B1462D34698D00F97B5E /* Build configuration list for PBXNativeTarget "SculptyUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				9D80B1472D34698D00F97B5E /* Debug */,
-				9D80B1482D34698D00F97B5E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		9D1E5CB72E44866400DF281B /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
+		9D8963642E49B0E400C42E34 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
 			requirement = {
@@ -918,7 +670,15 @@
 				minimumVersion = 0.59.1;
 			};
 		};
-		9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
+		9D8963652E49B0F300C42E34 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.2;
+			};
+		};
+		9D8963682E49B10100C42E34 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/hackiftekhar/IQKeyboardManager";
 			requirement = {
@@ -926,31 +686,23 @@
 				minimumVersion = 8.0.1;
 			};
 		};
-		9DFA62DC2E3EAF25001A0D11 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/airbnb/lottie-spm.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 4.5.2;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		9D1E5F0F2E4487DC00DF281B /* SwiftLintBuildToolPlugin */ = {
+		9D8963662E49B0F300C42E34 /* Lottie */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9D1E5CB72E44866400DF281B /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */;
-			productName = "plugin:SwiftLintBuildToolPlugin";
+			package = 9D8963652E49B0F300C42E34 /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
 		};
-		9D39BDE12E1797D7005982C8 /* IQKeyboardManagerSwift */ = {
+		9D8963692E49B10100C42E34 /* IQKeyboardManagerSwift */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9D39BDE02E1797D7005982C8 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
+			package = 9D8963682E49B10100C42E34 /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
 			productName = IQKeyboardManagerSwift;
 		};
-		9DFA62DD2E3EAF25001A0D11 /* Lottie */ = {
+		9DECA8B82E4A372D00063767 /* SwiftLintBuildToolPlugin */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9DFA62DC2E3EAF25001A0D11 /* XCRemoteSwiftPackageReference "lottie-spm" */;
-			productName = Lottie;
+			package = 9D8963642E49B0E400C42E34 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */;
+			productName = "plugin:SwiftLintBuildToolPlugin";
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
