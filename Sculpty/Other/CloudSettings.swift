@@ -37,6 +37,7 @@ class CloudSettings: ObservableObject {
         let defaults: [String: Any] = [
             UserKeys.accentColorHex.rawValue: "#2563EB",
             UserKeys.dailyCalories.rawValue: 2000,
+            UserKeys.dailyWater.rawValue: 100,
             UserKeys.enableAutoBackup.rawValue: false,
             UserKeys.enableHaptics.rawValue: true,
             UserKeys.enableLiveActivities.rawValue: true,
@@ -129,10 +130,25 @@ class CloudSettings: ObservableObject {
     }
     
     var units: String {
-        get { userDefaults.string(forKey: UserKeys.units.rawValue) ?? "metric" }
+        get { userDefaults.string(forKey: UserKeys.units.rawValue) ?? "Imperial" }
         set {
+            let currentValue = userDefaults.string(forKey: UserKeys.units.rawValue) ?? "Imperial"
+            guard currentValue != newValue else { return }
+            
             objectWillChange.send()
             setValue(newValue, for: .units)
+            
+            if newValue == "Metric",
+               let from = VolumeUnit(rawValue: "oz"),
+               let to = VolumeUnit(rawValue: "ml") {
+                dailyWater = Int(round(from.convert(Double(dailyWater), to: to) / 1000))
+            } else if newValue == "Imperial",
+                      let from = VolumeUnit(rawValue: "ml"),
+                      let to = VolumeUnit(rawValue: "oz") {
+                dailyWater = Int(round(from.convert(Double(dailyWater) * 1000, to: to)))
+            } else {
+                dailyWater = newValue == "Metric" ? 3 : 100
+            }
         }
     }
     
@@ -150,6 +166,24 @@ class CloudSettings: ObservableObject {
             if let intValue = Int(newValue) {
                 objectWillChange.send()
                 dailyCalories = intValue
+            }
+        }
+    }
+    
+    var dailyWater: Int {
+        get { userDefaults.integer(forKey: UserKeys.dailyWater.rawValue) }
+        set {
+            objectWillChange.send()
+            setValue(newValue, for: .dailyWater)
+        }
+    }
+    
+    var dailyWaterString: String {
+        get { String(dailyWater) }
+        set {
+            if let intValue = Int(newValue) {
+                objectWillChange.send()
+                dailyWater = intValue
             }
         }
     }

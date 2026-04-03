@@ -17,27 +17,22 @@ struct PerformSet: View {
     
     @StateObject private var activityManager = WorkoutActivityManager.shared
     
-    @State private var exercises: [WorkoutExercise]
     @State private var exerciseLogs: [ExerciseLog]
-    
+
     private var isValid: Bool {
-        let exerciseLogIndex = exerciseLog.index
-        
-        if exercises[exerciseLogIndex].exercise?.type != nil,
+        if exerciseLog.exercise?.exercise?.type != nil,
            let setLogIndex = exerciseLog.setLogs.firstIndex(where: { $0.id == setLog.id }),
-           exerciseLogs[exerciseLogIndex].setLogs[setLogIndex].set != nil {
+           exerciseLog.setLogs[setLogIndex].set != nil {
             return true
         }
-        
+
         return false
     }
-    
+
     private var showTextColor: Bool {
-        let exerciseLogIndex = exerciseLog.index
-        
-        guard exercises[exerciseLogIndex].exercise?.type != nil,
+        guard exerciseLog.exercise?.exercise?.type != nil,
               let setLogIndex = exerciseLog.setLogs.firstIndex(where: { $0.id == setLog.id }),
-              exerciseLogs[exerciseLogIndex].setLogs[setLogIndex].set != nil else {
+              exerciseLog.setLogs[setLogIndex].set != nil else {
             return false
         }
         
@@ -68,7 +63,6 @@ struct PerformSet: View {
         
         self._restTimer = ObservedObject(wrappedValue: restTimer)
         
-        exercises = workoutLog.exerciseLogs.sorted { $0.index < $1.index }.compactMap { $0.exercise }
         exerciseLogs = workoutLog.exerciseLogs.sorted { $0.index < $1.index }
     }
     
@@ -76,16 +70,15 @@ struct PerformSet: View {
         if let exercise = exerciseLog.exercise,
            let eSet = setLog.set {
             Button {
-                let exerciseLogIndex = exerciseLog.index
-                
-                if let type = exercises[exerciseLogIndex].exercise?.type,
-                   let setLogIndex = exerciseLog.setLogs.firstIndex(where: { $0.id == setLog.id }), // swiftlint:disable:this line_length
-                   let eSet = exerciseLogs[exerciseLogIndex].setLogs[setLogIndex].set { // swiftlint:disable:this line_length
+                if let exerciseLogArrayIndex = exerciseLogs.firstIndex(where: { $0.id == exerciseLog.id }),
+                   let type = exerciseLog.exercise?.exercise?.type,
+                   let setLogIndex = exerciseLog.setLogs.firstIndex(where: { $0.id == setLog.id }),
+                   let eSet = exerciseLog.setLogs[setLogIndex].set {
                     if type == .weight {
                         Popup.show(content: {
                             EditWeightSetPopup(
                                 set: eSet,
-                                log: $exerciseLogs[exerciseLogIndex].setLogs[setLogIndex], // swiftlint:disable:this line_length
+                                log: $exerciseLogs[exerciseLogArrayIndex].setLogs[setLogIndex],
                                 restTime: exercise.restTime,
                                 timer: restTimer
                             )
@@ -96,7 +89,7 @@ struct PerformSet: View {
                         Popup.show(content: {
                             EditDistanceSetPopup(
                                 set: eSet,
-                                log: $exerciseLogs[exerciseLogIndex].setLogs[setLogIndex], // swiftlint:disable:this line_length
+                                log: $exerciseLogs[exerciseLogArrayIndex].setLogs[setLogIndex],
                                 restTime: exercise.restTime,
                                 timer: restTimer
                             )

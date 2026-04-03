@@ -40,7 +40,7 @@ struct HomeMeasurementSection: View {
             VStack(alignment: .center, spacing: .spacingS) {
                 if !measurements.isEmpty {
                     ForEach(Array(measurements.prefix(3)), id: \.id) { measurement in
-                        HomeMeasusrementRow(measurement: measurement)
+                        HomeMeasurementRow(measurement: measurement)
                     }
                 } else {
                     VStack(alignment: .center, spacing: .spacingXS) {

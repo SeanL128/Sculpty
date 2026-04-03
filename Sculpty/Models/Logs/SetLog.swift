@@ -135,7 +135,7 @@ class SetLog: Identifiable {
         if set?.type == .main,
            let weight = weight,
            let reps = reps {
-            return round(((weight / Double(reps) / Double(reps)) * (1.0 + (Double(reps) / 30.0))), 2)
+            return round(((weight / Double(reps)) * (1.0 + (Double(reps) / 30.0))), 2)
         } else {
             return 0
         }

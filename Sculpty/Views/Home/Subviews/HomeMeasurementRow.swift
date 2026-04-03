@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct HomeMeasusrementRow: View {
+struct HomeMeasurementRow: View {
     let measurement: Measurement
     
     var body: some View {

@@ -205,7 +205,11 @@ struct UpsertWorkout: View {
                                         _ = withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
                                             exercises.remove(at: index)
                                         }
-                                        
+
+                                        for (i, exercise) in exercises.sorted(by: { $0.index < $1.index }).enumerated() {
+                                            exercise.index = i
+                                        }
+
                                         hasUnsavedChanges = true
                                     } label: {
                                         Image(systemName: "xmark")
@@ -321,7 +325,7 @@ struct UpsertWorkout: View {
             var index = -1
             
             do {
-                index = (try context.fetch(FetchDescriptor<Workout>()).map { $0.index }.max() ?? -1) + 1
+                index = (try context.fetch(FetchDescriptor<Workout>()).filter { !$0.unstructured }.map { $0.index }.max() ?? -1) + 1 // swiftlint:disable:this line_length
             } catch {
                 debugLog(error.localizedDescription)
                 
@@ -361,7 +365,7 @@ struct UpsertWorkout: View {
             var index = -1
             
             do {
-                index = (try context.fetch(FetchDescriptor<Workout>()).map { $0.index }.max() ?? -1) + 1
+                index = (try context.fetch(FetchDescriptor<Workout>()).filter { !$0.unstructured }.map { $0.index }.max() ?? -1) + 1 // swiftlint:disable:this line_length
             } catch {
                 debugLog(error.localizedDescription)
                 
