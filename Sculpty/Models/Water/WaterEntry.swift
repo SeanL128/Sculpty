@@ -50,8 +50,8 @@ class WaterEntry: Identifiable {
     }
     
     func getConvertedAmount() -> Double {
-        if let from = VolumeUnit(rawValue: units),
-           let to = VolumeUnit(rawValue: UnitsManager.volume) {
+        if let from = VolumeUnit(rawValue: units.lowercased()),
+           let to = VolumeUnit(rawValue: UnitsManager.volume.lowercased()) {
             return from.convert(amount, to: to)
         } else {
             return amount

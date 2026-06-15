@@ -212,8 +212,6 @@ class DataTransferManager {
             try deleteAllEntities(of: Measurement.self, in: context)
             try deleteAllEntities(of: WaterEntry.self, in: context)
             try deleteAllEntities(of: WaterLog.self, in: context)
-            
-            try context.save()
         } catch {
             debugLog("Error during clearAllData: \(error.localizedDescription)")
             throw error

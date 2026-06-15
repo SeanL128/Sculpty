@@ -361,7 +361,7 @@ class CloudSettings: ObservableObject {
     var calorieReminderHour: Int? {
         get {
             let value = userDefaults.integer(forKey: UserKeys.calorieReminderHour.rawValue)
-            return value == 0 ? nil : value
+            return value
         }
         set {
             objectWillChange.send()
@@ -412,7 +412,7 @@ class CloudSettings: ObservableObject {
     var measurementReminderHour: Int? {
         get {
             let value = userDefaults.integer(forKey: UserKeys.measurementReminderHour.rawValue)
-            return value == 0 ? nil : value
+            return value
         }
         set {
             objectWillChange.send()
@@ -506,7 +506,7 @@ class CloudSettings: ObservableObject {
         let calendar = Calendar.current
         let weeksSinceReset = calendar.dateComponents([.weekOfYear], from: lastReset, to: now).weekOfYear ?? 0
         
-        if weeksSinceReset > 1 {
+        if weeksSinceReset >= 1 {
             weeklyNutritionSearches = 0
             weeklyBarcodeScans = 0
             lastNutritionResetDate = now

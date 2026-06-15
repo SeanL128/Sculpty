@@ -173,6 +173,14 @@ async function handleSearch(request) {
     }
     
     const data = await response.json()
+
+    // FatSecret returns foods.food as a single object when exactly one result
+    // matches, and as an array otherwise. Normalize to an array so the app can
+    // always decode it as a list.
+    if (data.foods && data.foods.food && !Array.isArray(data.foods.food)) {
+      data.foods.food = [data.foods.food]
+    }
+
     console.log(`Found ${data.foods?.food?.length || 0} results for "${query}"`)
     
     return setCorsHeaders(new Response(JSON.stringify(data), {

@@ -124,7 +124,7 @@ struct HomeWaterSection: View {
     
     private func updateWidgets() {
         WidgetDataUpdater.shared.updateWaterWidgetData(
-            amountLogged: Int(round(totalAmount)),
+            amountLogged: Int(round(totalAmount / (settings.units == "Metric" ? 1000 : 1))),
             targetAmount: settings.dailyWater,
             units: dailyTargetUnits
         )

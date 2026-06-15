@@ -37,7 +37,7 @@ struct ByExerciseStats: View {
                 .compactMap {
                     if let weight = $0.weight,
                        let reps = $0.reps {
-                        return weight / Double(reps) / Double(reps)
+                        return weight / Double(reps)
                     } else {
                         return nil
                     }
