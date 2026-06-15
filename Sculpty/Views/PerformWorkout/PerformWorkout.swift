@@ -79,6 +79,9 @@ struct PerformWorkout: View {
                                 totalTimer?.invalidate()
                                 totalTimer = nil
                                 
+                                activityUpdateTimer?.invalidate()
+                                activityUpdateTimer = nil
+                                
                                 do {
                                     log.completed = true
                                     
@@ -153,7 +156,7 @@ struct PerformWorkout: View {
                                     .bodyText()
                                     .monospacedDigit()
                                 
-                                Text("Total Time: \(timeIntervalToString(totalTime))")
+                                Text("Total Time: \(lengthToString(length: totalTime))")
                                     .bodyText()
                                     .monospacedDigit()
                             }
@@ -182,9 +185,9 @@ struct PerformWorkout: View {
                 }
                 
                 if settings.enableLiveActivities {
-                    activityManager.registerActiveWorkout(log)
-                    
                     if !activityManager.hasActiveLiveActivity {
+                        activityManager.registerActiveWorkout(log)
+                        
                         activityManager.startWorkoutActivity(for: log)
                     }
                     
@@ -259,18 +262,9 @@ struct PerformWorkout: View {
                         WorkoutSummaryPopup(log: log)
                     })
                     
-                    activityManager.endCurrentActivity()
+                    activityManager.endWorkoutActivity(for: log)
                 }
             }
         }
-    }
-    
-    private func timeIntervalToString(_ time: Double) -> String {
-        let interval = Int(time)
-        let seconds = interval % 60
-        let minutes = (interval / 60) % 60
-        let hours = (interval / 3600) % 60
-        
-        return String(format: "%02d:%02d:%02d", hours, minutes, seconds)
     }
 }

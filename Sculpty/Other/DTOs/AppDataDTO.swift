@@ -14,6 +14,7 @@ struct AppDataDTO: Codable {
     var measurements: [MeasurementDTO]
     var customFoods: [CustomFoodDTO]
     var caloriesLogs: [CaloriesLogDTO]
+    var waterLogs: [WaterLogDTO]?
     var userSettings: UserSettingsDTO?
     
     func toModels() -> (
@@ -22,7 +23,8 @@ struct AppDataDTO: Codable {
         workoutLogs: [WorkoutLog],
         measurements: [Measurement],
         customFoods: [CustomFood],
-        caloriesLogs: [CaloriesLog]
+        caloriesLogs: [CaloriesLog],
+        waterLogs: [WaterLog]
     ) {
         let exerciseModels = exercises.map { $0.toModel() }
         let exerciseMap = Dictionary(uniqueKeysWithValues: exerciseModels.map { ($0.id, $0) })
@@ -41,6 +43,7 @@ struct AppDataDTO: Codable {
         let measurementModels = measurements.map { $0.toModel() }
         let customFoodModels = customFoods.map { $0.toModel() }
         let caloriesLogModels = caloriesLogs.map { $0.toModel() }
+        let waterLogModels = (waterLogs ?? []).map { $0.toModel() }
         
         return (
             exercises: exerciseModels,
@@ -48,7 +51,8 @@ struct AppDataDTO: Codable {
             workoutLogs: workoutLogModels,
             measurements: measurementModels,
             customFoods: customFoodModels,
-            caloriesLogs: caloriesLogModels
+            caloriesLogs: caloriesLogModels,
+            waterLogs: waterLogModels
         )
     }
     
@@ -59,6 +63,7 @@ struct AppDataDTO: Codable {
         measurements: [Measurement],
         customFoods: [CustomFood],
         caloriesLogs: [CaloriesLog],
+        waterLogs: [WaterLog],
         includeSettings: Bool = true
     ) -> Data? {
         let exerciseDTOs = exercises.map { ExerciseDTO(from: $0) }
@@ -67,6 +72,7 @@ struct AppDataDTO: Codable {
         let measurementDTOs = measurements.map { MeasurementDTO(from: $0) }
         let customFoodDTOs = customFoods.map { CustomFoodDTO(from: $0) }
         let caloriesLogDTOs = caloriesLogs.map { CaloriesLogDTO(from: $0) }
+        let waterLogDTOs = waterLogs.map { WaterLogDTO(from: $0) }
         
         let userSettingsDTO = includeSettings ? UserSettingsDTO(from: CloudSettings.shared) : nil
         
@@ -77,6 +83,7 @@ struct AppDataDTO: Codable {
             measurements: measurementDTOs,
             customFoods: customFoodDTOs,
             caloriesLogs: caloriesLogDTOs,
+            waterLogs: waterLogDTOs,
             userSettings: userSettingsDTO
         )
         

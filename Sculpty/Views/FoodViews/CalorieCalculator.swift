@@ -98,7 +98,7 @@ struct CalorieCalculator: View {
                 feedback: .selection
             ) {
                 HStack(alignment: .center, spacing: .spacingXS) {
-                    Text(settings.units == "Imperial" ? "Imperial (mi, ft, in, lbs)" : "Metric (km, m, cm, kg)")
+                    Text(settings.units == "Imperial" ? "Imperial (mi, ft, in, lbs, oz)" : "Metric (km, m, cm, kg, mL)")
                         .bodyText()
                     
                     Image(systemName: "chevron.up.chevron.down")

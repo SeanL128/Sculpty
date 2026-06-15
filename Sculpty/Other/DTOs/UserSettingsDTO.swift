@@ -10,6 +10,7 @@ import Foundation
 struct UserSettingsDTO: Codable {
     var accentColorHex: String?
     var dailyCalories: Int?
+    var dailyWater: Int?
     var enableAutoBackup: Bool?
     var enableHaptics: Bool?
     var enableLiveActivities: Bool?
@@ -41,6 +42,7 @@ struct UserSettingsDTO: Codable {
     init(from settings: CloudSettings) {
         self.accentColorHex = settings.accentColorHex
         self.dailyCalories = settings.dailyCalories
+        self.dailyWater = settings.dailyWater
         self.enableAutoBackup = settings.enableAutoBackup
         self.enableHaptics = settings.enableHaptics
         self.enableLiveActivities = settings.enableLiveActivities
@@ -71,12 +73,20 @@ struct UserSettingsDTO: Codable {
     }
     
     func applyTo(settings: CloudSettings) {
+        if let units = units {
+            settings.units = units
+        }
+        
         if let accentColorHex = accentColorHex {
             settings.accentColorHex = accentColorHex
         }
         
         if let dailyCalories = dailyCalories {
             settings.dailyCalories = dailyCalories
+        }
+        
+        if let dailyWater = dailyWater {
+            settings.dailyWater = dailyWater
         }
         
         if let enableAutoBackup = enableAutoBackup {
@@ -137,10 +147,6 @@ struct UserSettingsDTO: Codable {
         
         if let targetWeeklyWorkouts = targetWeeklyWorkouts {
             settings.targetWeeklyWorkouts = targetWeeklyWorkouts
-        }
-        
-        if let units = units {
-            settings.units = units
         }
         
         if let enableNotifications = enableNotifications {

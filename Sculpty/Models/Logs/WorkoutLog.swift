@@ -22,6 +22,7 @@ class WorkoutLog: Identifiable {
         get { _exerciseLogs ?? [] }
         set { _exerciseLogs = newValue.isEmpty ? nil : newValue }
     }
+    var unstructured: Bool = false
     
     init(
         workout: Workout,
@@ -36,6 +37,7 @@ class WorkoutLog: Identifiable {
         self.completed = completed
         self.start = start
         self.end = end
+        self.unstructured = workout.unstructured
         
         if let exerciseLogs = exerciseLogs {
             self.exerciseLogs = exerciseLogs

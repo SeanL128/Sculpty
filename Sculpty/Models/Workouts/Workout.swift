@@ -23,6 +23,7 @@ class Workout: Identifiable {
     }
     var notes: String = ""
     var lastStarted: Date?
+    var unstructured: Bool = false
     var hidden: Bool = false
     
     var _workoutLogs: [WorkoutLog]?
@@ -37,6 +38,7 @@ class Workout: Identifiable {
         exercises: [WorkoutExercise] = [],
         notes: String = "",
         lastStarted: Date? = nil,
+        unstructured: Bool = false,
         hidden: Bool = false
     ) {
         self.index = index
@@ -44,6 +46,7 @@ class Workout: Identifiable {
         self.exercises = exercises
         self.notes = notes
         self.lastStarted = lastStarted
+        self.unstructured = unstructured
         self.hidden = hidden
     }
     

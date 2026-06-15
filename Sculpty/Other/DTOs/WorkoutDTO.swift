@@ -14,6 +14,7 @@ struct WorkoutDTO: Identifiable, Codable {
     var exercises: [WorkoutExerciseDTO]
     var notes: String
     var lastStarted: Date?
+    var unstructured: Bool? = false
     var hidden: Bool
     
     init(from model: Workout) {
@@ -23,6 +24,7 @@ struct WorkoutDTO: Identifiable, Codable {
         self.exercises = model.exercises.map { WorkoutExerciseDTO(from: $0) }
         self.notes = model.notes
         self.lastStarted = model.lastStarted
+        self.unstructured = model.unstructured
         self.hidden = model.hidden
     }
     
@@ -33,6 +35,7 @@ struct WorkoutDTO: Identifiable, Codable {
             exercises: exercises.map { $0.toModel(exerciseMap: exerciseMap) },
             notes: notes,
             lastStarted: lastStarted,
+            unstructured: unstructured ?? false,
             hidden: hidden
         )
         workout.id = id

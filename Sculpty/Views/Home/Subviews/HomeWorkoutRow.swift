@@ -13,7 +13,11 @@ struct HomeWorkoutRow: View {
     
     var body: some View {
         NavigationLink {
-            PerformWorkout(log: log)
+            if log.unstructured {
+                PerformUnstructuredWorkout(log: log)
+            } else {
+                PerformWorkout(log: log)
+            }
         } label: {
             HStack(alignment: .center, spacing: .spacingXS) {
                 Text(workout.name)
@@ -22,20 +26,22 @@ struct HomeWorkoutRow: View {
                 
                 Spacer()
                 
-                HStack(alignment: .center, spacing: .spacingS) {
-                    ProgressView(value: log.getProgress())
-                        .frame(height: 6)
-                        .frame(width: 100)
-                        .progressViewStyle(.linear)
-                        .accentColor(ColorManager.text)
-                        .scaleEffect(x: 1, y: 1.5, anchor: .center)
-                        .clipShape(RoundedRectangle(cornerRadius: 6))
-                        .animation(.easeInOut(duration: 0.3), value: log.getProgress())
-                    
-                    Text("\((round(log.getProgress() * 100)).formatted())%")
-                        .bodyText()
-                        .frame(width: 50)
-                        .monospacedDigit()
+                if !log.unstructured {
+                    HStack(alignment: .center, spacing: .spacingS) {
+                        ProgressView(value: log.getProgress())
+                            .frame(height: 6)
+                            .frame(width: 100)
+                            .progressViewStyle(.linear)
+                            .accentColor(ColorManager.text)
+                            .scaleEffect(x: 1, y: 1.5, anchor: .center)
+                            .clipShape(RoundedRectangle(cornerRadius: 6))
+                            .animation(.easeInOut(duration: 0.3), value: log.getProgress())
+                        
+                        Text("\((round(log.getProgress() * 100)).formatted())%")
+                            .bodyText()
+                            .frame(width: 50)
+                            .monospacedDigit()
+                    }
                 }
                 
                 Image(systemName: "chevron.right")

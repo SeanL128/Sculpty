@@ -21,5 +21,6 @@ struct KeyboardDoneButton: View {
             .textColor()
             .animatedButton()
         }
+        .padding(.horizontal, .spacingL)
     }
 }

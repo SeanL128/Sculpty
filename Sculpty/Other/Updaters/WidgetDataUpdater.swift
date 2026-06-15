@@ -13,7 +13,7 @@ class WidgetDataUpdater {
     
     private init() { }
     
-    func updateWidgetData(
+    func updateCaloriesWidgetData(
         caloriesLogged: Int,
         targetCalories: Int,
         carbs: Int,
@@ -31,8 +31,22 @@ class WidgetDataUpdater {
         WidgetCenter.shared.reloadAllTimelines()
     }
     
+    func updateWaterWidgetData(
+        amountLogged: Int,
+        targetAmount: Int,
+        units: String
+    ) {
+        guard let sharedDefaults = UserDefaults(suiteName: "group.app.sculpty.SculptyApp") else { return }
+        
+        sharedDefaults.set(max(0, amountLogged), forKey: UserKeys.widgetWaterLogged.rawValue)
+        sharedDefaults.set(max(0, targetAmount), forKey: UserKeys.widgetWaterTarget.rawValue)
+        sharedDefaults.set(units, forKey: UserKeys.widgetWaterUnits.rawValue)
+        
+        WidgetCenter.shared.reloadAllTimelines()
+    }
+    
     func updateFromCaloriesBreakdown(_ breakdown: (Int, Int, Int, Int), targetCalories: Int) {
-        updateWidgetData(
+        updateCaloriesWidgetData(
             caloriesLogged: breakdown.0,
             targetCalories: targetCalories,
             carbs: breakdown.1,

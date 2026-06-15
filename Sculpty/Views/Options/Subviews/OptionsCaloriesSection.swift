@@ -25,7 +25,7 @@ struct OptionsCaloriesSection: View {
                 .onChange(of: settings.dailyCalories) {
                     guard let sharedDefaults = UserDefaults(suiteName: "group.app.sculpty.SculptyApp") else { return }
                     
-                    WidgetDataUpdater.shared.updateWidgetData(
+                    WidgetDataUpdater.shared.updateCaloriesWidgetData(
                         caloriesLogged: sharedDefaults.integer(forKey: UserKeys.widgetCaloriesLogged.rawValue),
                         targetCalories: settings.dailyCalories,
                         carbs: sharedDefaults.integer(forKey: UserKeys.widgetCarbs.rawValue),

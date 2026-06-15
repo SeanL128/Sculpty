@@ -28,35 +28,8 @@ struct Home: View {
             // MARK: Measurement Section
             HomeMeasurementSection()
             
-            // MARK: Insights Link
-//            NavigationLink {
-//                Insights()
-//            } label: {
-//                HStack(alignment: .center) {
-//                    HStack(alignment: .center) {
-//                        Spacer()
-//                        
-//                        Image(systemName: "chart.xyaxis.line")
-//                            .font(Font.system(size: 18))
-//                        
-//                        Spacer()
-//                    }
-//                    .frame(width: 25)
-//                    
-//                    Text("INSIGHTS")
-//                        .headingText(size: 24)
-//                    
-//                    Image(systemName: "chevron.right")
-//                        .font(Font.system(size: 18))
-//                        .padding(.leading, 4)
-//                    
-//                    Spacer()
-//                }
-//            }
-//            .textColor()
-//            .frame(maxWidth: .infinity)
-            
-            Spacer()
+            // MARK: Water Section
+            HomeWaterSection()
         }
     }
 }

@@ -21,7 +21,9 @@ class WorkoutActivityManager: ObservableObject {
         return currentActivity != nil
     }
     
-    private init() { }
+    private init() {
+        currentActivity = Activity<WorkoutLiveActivityAttributes>.activities.first
+    }
     
     func startWorkoutActivity(for workoutLog: WorkoutLog) {
         guard ActivityAuthorizationInfo().areActivitiesEnabled else { return }
@@ -64,25 +66,25 @@ class WorkoutActivityManager: ObservableObject {
     }
     
     func endCurrentActivity() {
-        guard let activity = currentActivity else { return }
-        
         Task {
-            await activity.end(activity.content, dismissalPolicy: .immediate)
+            for activity in Activity<WorkoutLiveActivityAttributes>.activities {
+                await activity.end(activity.content, dismissalPolicy: .immediate)
+            }
             
             currentActivity = nil
         }
     }
     
     func endWorkoutActivity(for workoutLog: WorkoutLog) {
-        guard let activity = currentActivity else { return }
-        
         let finalState = createContentState(from: workoutLog)
         
         Task {
-            await activity.end(
-                ActivityContent(state: finalState, staleDate: nil),
-                dismissalPolicy: .after(.now + 5)
-            )
+            for activity in Activity<WorkoutLiveActivityAttributes>.activities {
+                await activity.end(
+                    ActivityContent(state: finalState, staleDate: nil),
+                    dismissalPolicy: .after(.now + 5)
+                )
+            }
             
             currentActivity = nil
         }
@@ -151,7 +153,7 @@ class WorkoutActivityManager: ObservableObject {
     private func getCurrentExercise(from workoutLog: WorkoutLog) -> ExerciseLog? {
         return workoutLog.exerciseLogs
             .sorted { $0.index < $1.index }
-            .first { !$0.completed }
+            .first { $0.setLogs.contains { !$0.completed && !$0.skipped } }
     }
     
     private func getCurrentSet(from workoutLog: WorkoutLog) -> SetLog? {

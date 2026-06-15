@@ -282,7 +282,8 @@ struct SearchFood: View {
                         .filter { $0.type == .fatSecret }
                         .sorted { $0.date > $1.date }
                         .compactMap { $0.fatSecretFood }
-                        .prefix(15)
+                        .removingDuplicates()
+                        .prefix(30)
                     
                     for food in fatSecretFoods where !recentFatSecretFoods.contains(where: {
                         $0.food_id == food.food_id
@@ -296,7 +297,8 @@ struct SearchFood: View {
                         .filter { $0.type == .custom && $0.customFood?.hidden == false }
                         .sorted { $0.date > $1.date }
                         .compactMap { $0.customFood }
-                        .prefix(15)
+                        .removingDuplicates()
+                        .prefix(30)
                     
                     for food in customFoods where !recentCustomFoods.contains(where: { $0.id == food.id }) {
                         recentCustomFoods.append(food)

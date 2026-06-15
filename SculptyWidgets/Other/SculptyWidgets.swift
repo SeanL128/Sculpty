@@ -16,5 +16,8 @@ struct SculptyWidgets: WidgetBundle {
         CaloriesWidget()
         CaloriesLoggedWidget()
         CaloriesRemainingWidget()
+        
+        WaterLoggedWidget()
+        WaterRemainingWidget()
     }
 }

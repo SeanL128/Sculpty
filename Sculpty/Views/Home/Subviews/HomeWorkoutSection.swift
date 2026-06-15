@@ -22,7 +22,8 @@ struct HomeWorkoutSection: View {
             let logs = try context.fetch(FetchDescriptor<WorkoutLog>())
                 .filter {
                     ($0.started && $0.start >= twentyFourHoursAgo && !$0.completed) ||
-                    ($0.completed && $0.end >= oneHourAgo) }
+                    ($0.completed && $0.end >= oneHourAgo)
+                }
                 .sorted { $0.start < $1.start }
             
             return logs

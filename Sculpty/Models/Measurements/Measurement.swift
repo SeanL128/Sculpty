@@ -42,10 +42,4 @@ class Measurement: Identifiable {
             return measurement
         }
     }
-    
-    private func ftToFtIn(_ ft: Double) -> String {
-        let inches = ft - (ft.truncatingRemainder(dividingBy: 12))
-        
-        return "\(Int(ft))\(inches == 0 ? "" : " \(Int(inches))")"
-    }
 }
