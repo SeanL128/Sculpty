@@ -34,7 +34,7 @@ struct WaterRemainingProvider: TimelineProvider {
         let targetAmount = sharedDefaults.integer(forKey: UserKeys.widgetWaterTarget.rawValue)
         let units = sharedDefaults.string(forKey: UserKeys.widgetWaterUnits.rawValue) ?? "oz"
         
-        let actualTarget = targetAmount > 0 ? targetAmount : 2200
+        let actualTarget = targetAmount > 0 ? targetAmount : 100
         let amountRemaining = max(0, actualTarget - amountLogged)
         
         return WaterRemainingEntry(

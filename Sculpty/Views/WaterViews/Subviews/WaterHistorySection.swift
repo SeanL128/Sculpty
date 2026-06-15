@@ -47,7 +47,7 @@ struct WaterHistorySection: View {
                     .animatedButton()
                 }
                 
-                Text("\(Int(log.getTotalAmount()))cal")
+                Text("\(Int(log.getTotalAmount()))\(UnitsManager.volume)")
                     .bodyText(weight: .regular)
                     .secondaryColor()
                     .monospacedDigit()

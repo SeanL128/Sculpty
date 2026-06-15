@@ -19,13 +19,13 @@ struct WaterLoggedProvider: TimelineProvider {
     }
     
     func getTimeline(in context: Context, completion: @escaping (Timeline<Entry>) -> ()) {
-        let entry = getCurrentLoggedCalories()
+        let entry = getCurrentLoggedWater()
         let timeline = Timeline(entries: [entry], policy: .after(Calendar.current.date(byAdding: .minute, value: 15, to: Date()) ?? Date()))
         
         completion(timeline)
     }
     
-    private func getCurrentLoggedCalories() -> WaterLoggedEntry {
+    private func getCurrentLoggedWater() -> WaterLoggedEntry {
         guard let sharedDefaults = UserDefaults(suiteName: "group.app.sculpty.SculptyApp") else {
             return WaterLoggedEntry(date: Date(), amountLogged: 0, units: "oz")
         }
