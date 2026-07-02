@@ -1,0 +1,9 @@
+# graphify — local/machine-specific artifacts only; graph.json/graph.html/
+# GRAPH_REPORT.md/.graphify_labels.json/manifest.json are committed on purpose
+# so clones keep the semantic doc extraction and curated community labels.
+graphify-out/cache/
+graphify-out/transcripts/
+graphify-out/cost.json
+graphify-out/.graphify_python
+graphify-out/.graphify_root
+graphify-out/.graphify_transcripts.json
