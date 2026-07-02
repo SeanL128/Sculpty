@@ -125,7 +125,12 @@ struct Main: View {
             let workouts = try context.fetch(FetchDescriptor<Workout>())
             
             let invalidWorkouts = workouts.filter { workout in
-                workout.index < 0 || workout.exercises.isEmpty || workout.exercises.allSatisfy { $0.exercise == nil }
+                workout.index < 0 ||
+                (!workout.unstructured &&
+                 (workout.exercises.isEmpty ||
+                  workout.exercises.allSatisfy { $0.exercise == nil }
+                 )
+                )
             }
             
             if !invalidWorkouts.isEmpty {

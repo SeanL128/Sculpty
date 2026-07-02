@@ -230,7 +230,7 @@ struct ByWorkoutStats: View {
                 EmptyState(
                     image: "dumbbell",
                     text: "No data found\(workout != nil ? " for \(workout?.name ?? "this workout")" : "")",
-                    subtext: "Try selecting a \(workout != nil ? "different" : "") workout"
+                    subtext: "Try selecting a \(workout != nil ? "different" : "")workout"
                 )
             }
         }

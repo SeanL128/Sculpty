@@ -13,6 +13,8 @@ struct PerformExercise: View {
     let workoutLog: WorkoutLog
     let exerciseLog: ExerciseLog
     
+    @State private var nextExercise: Exercise?
+    
     @ObservedObject var restTimer: RestTimer
     
     var body: some View {
@@ -20,11 +22,37 @@ struct PerformExercise: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: .spacingM) {
                     VStack(alignment: .leading, spacing: .spacingXS) {
-                        Text(exercise.exercise?.name ?? "Exercise \(exercise.index + 1)")
-                            .subheadingText()
+                        if workoutLog.unstructured {
+                            NavigationLink {
+                                SelectExercise(selectedExercise: $nextExercise)
+                            } label: {
+                                HStack(alignment: .center, spacing: .spacingXS) {
+                                    Text(exercise.exercise?.name ?? "Exercise \(exercise.index + 1)")
+                                        .subheadingText()
+                                        .textColor()
+                                    
+                                    Image(systemName: "chevron.right")
+                                        .bodyImage()
+                                }
+                            }
                             .textColor()
+                            .animatedButton()
+                            .onChange(of: nextExercise) {
+                                if nextExercise != nil {
+                                    withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) {
+                                        exerciseLog.exercise?.exercise = nextExercise
+                                    }
+                                    
+                                    nextExercise = nil
+                                }
+                            }
+                        } else {
+                            Text(exercise.exercise?.name ?? "Exercise \(exercise.index + 1)")
+                                .subheadingText()
+                                .textColor()
+                        }
                         
-                        if settings.showTempo {
+                        if settings.showTempo && !workoutLog.unstructured {
                             Button {
                                 Popup.show(content: {
                                     TempoPopup(tempo: exercise.tempo)
@@ -80,8 +108,7 @@ struct PerformExercise: View {
                         .animation(.spring(response: 0.4, dampingFraction: 0.8), value: exerciseLog.setLogs.count)
                     }
                     
-                    if exerciseLog.setLogs.allSatisfy({ $0.completed || $0.skipped }),
-                       !workoutLog.completed {
+                    if (exerciseLog.setLogs.allSatisfy({ $0.completed || $0.skipped }) || workoutLog.unstructured) && !workoutLog.completed { // swiftlint:disable:this line_length
                         Button {
                             let nextIndex = exercise.sets.isEmpty ? 0 : (exercise.sets.map { $0.index }.max() ?? -1) + 1 // swiftlint:disable:this line_length
                             
@@ -94,6 +121,10 @@ struct PerformExercise: View {
                                     type: exercise.exercise?.type ?? .weight
                                 )
                             newSet.index = nextIndex
+                            
+                            if workoutLog.unstructured && !workoutLog.completed {
+                                exercise.sets.append(newSet)
+                            }
                             
                             exerciseLog.setLogs.append(SetLog(from: newSet))
                         } label: {

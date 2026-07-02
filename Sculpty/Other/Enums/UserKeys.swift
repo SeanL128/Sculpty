@@ -10,6 +10,7 @@ import Foundation
 enum UserKeys: String, CaseIterable {
     case accentColorHex = "ACCENT_COLOR_HEX"
     case dailyCalories = "DAILY_CALORIES"
+    case dailyWater = "DAILY_WATER"
     case enableAutoBackup = "ENABLE_AUTO_BACKUP"
     case enableHaptics = "ENABLE_HAPTICS"
     case enableLiveActivities = "ENABLE_LIVE_ACTIVITIES"
@@ -45,4 +46,7 @@ enum UserKeys: String, CaseIterable {
     case widgetCarbs = "WIDGET_CARBS"
     case widgetProtein = "WIDGET_PROTEIN"
     case widgetFat = "WIDGET_FAT"
+    case widgetWaterLogged = "WIDGET_WATER_LOGGED"
+    case widgetWaterTarget = "WIDGET_WATER_TARGET"
+    case widgetWaterUnits = "WIDGET_WATER_UNITS"
 }

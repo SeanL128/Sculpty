@@ -33,16 +33,22 @@ struct Options: View {
                     insertion: .move(edge: .trailing).combined(with: .opacity),
                     removal: .opacity
                 ))
-
-            OptionsStatsSection()
+            
+            OptionsWaterSection()
                 .transition(.asymmetric(
                     insertion: .move(edge: .leading).combined(with: .opacity),
                     removal: .opacity
                 ))
 
-            OptionsNotificationsSection()
+            OptionsStatsSection()
                 .transition(.asymmetric(
                     insertion: .move(edge: .trailing).combined(with: .opacity),
+                    removal: .opacity
+                ))
+
+            OptionsNotificationsSection()
+                .transition(.asymmetric(
+                    insertion: .move(edge: .leading).combined(with: .opacity),
                     removal: .opacity
                 ))
 

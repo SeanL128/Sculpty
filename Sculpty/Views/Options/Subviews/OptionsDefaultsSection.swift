@@ -17,7 +17,7 @@ struct OptionsDefaultsSection: View {
             VStack(alignment: .leading, spacing: .listSpacing) {
                 OptionsPickerRow(
                     title: "Units",
-                    text: settings.units == "Imperial" ? "Imperial (mi, ft, in, lbs)" : "Metric (km, m, cm, kg)",
+                    text: settings.units == "Imperial" ? "Imperial (mi, ft, in, lbs, oz)" : "Metric (km, m, cm, kg, mL)", // swiftlint:disable:this line_length
                     popup: UnitMenuPopup(selection: $settings.units)
                 )
             }

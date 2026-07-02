@@ -37,7 +37,7 @@ struct UnitMenuPopup: View {
                     Popup.dismissLast()
                 } label: {
                     HStack(alignment: .center) {
-                        Text("Imperial (mi, ft, in, lbs)")
+                        Text("Imperial (mi, ft, in, lbs, oz)")
                             .bodyText(weight: selection == "Imperial" ? .bold : .medium)
                             .multilineTextAlignment(.leading)
                         
@@ -61,7 +61,7 @@ struct UnitMenuPopup: View {
                     Popup.dismissLast()
                 } label: {
                     HStack(alignment: .center) {
-                        Text("Metric (km, m, cm, kg)")
+                        Text("Metric (km, m, cm, kg, mL)")
                             .bodyText(weight: selection == "Metric" ? .bold : .medium)
                             .multilineTextAlignment(.leading)
                         

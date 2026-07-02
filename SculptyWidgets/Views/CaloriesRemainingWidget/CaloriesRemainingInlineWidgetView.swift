@@ -15,7 +15,7 @@ struct CaloriesRemainingInlineWidgetView: View {
             Image(systemName: "target")
                 .secondaryText()
             
-            Text("\(entry.caloriesRemaining)cal logged")
+            Text("\(entry.caloriesRemaining)cal remaining")
                 .secondaryText(weight: .medium)
                 .monospacedDigit()
                 .lineLimit(1)

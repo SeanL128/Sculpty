@@ -35,7 +35,9 @@ struct SculptyApp: App {
             CaloriesLog.self,
             FoodEntry.self,
             Measurement.self,
-            CustomFood.self
+            CustomFood.self,
+            WaterLog.self,
+            WaterEntry.self
         ])
         
         let modelConfiguration = ModelConfiguration(

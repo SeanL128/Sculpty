@@ -89,7 +89,7 @@ struct AddFoodEntryPopup: View {
                         text: $caloriesInput,
                         isFocused: _isCaloriesFocused,
                         unit: "cal",
-                        type: .decimalPad
+                        type: .numberPad
                     )
                     .onChange(of: caloriesInput) {
                         caloriesInput = caloriesInput.filteredNumericWithoutDecimalPoint()
@@ -97,7 +97,7 @@ struct AddFoodEntryPopup: View {
                 }
                 
                 HStack(alignment: .center, spacing: .spacingS) {
-                    Input(title: "Carbs", text: $carbsInput, isFocused: _isCarbsFocused, unit: "g", type: .decimalPad)
+                    Input(title: "Carbs", text: $carbsInput, isFocused: _isCarbsFocused, unit: "g", type: .numberPad)
                         .onChange(of: carbsInput) {
                             carbsInput = carbsInput.filteredNumericWithoutDecimalPoint()
                         }
@@ -107,13 +107,13 @@ struct AddFoodEntryPopup: View {
                         text: $proteinInput,
                         isFocused: _isProteinFocused,
                         unit: "g",
-                        type: .decimalPad
+                        type: .numberPad
                     )
                     .onChange(of: proteinInput) {
                         proteinInput = proteinInput.filteredNumericWithoutDecimalPoint()
                     }
                     
-                    Input(title: "Fat", text: $fatInput, isFocused: _isFatFocused, unit: "g", type: .decimalPad)
+                    Input(title: "Fat", text: $fatInput, isFocused: _isFatFocused, unit: "g", type: .numberPad)
                         .onChange(of: fatInput) {
                             fatInput = fatInput.filteredNumericWithoutDecimalPoint()
                         }

@@ -151,6 +151,16 @@ class DataTransferManager {
                 context.insert(caloriesLog)
             }
             
+            for waterLogDTO in appData.waterLogs ?? [] {
+                let waterLog = waterLogDTO.toModel()
+                
+                for entry in waterLog.entries {
+                    entry.waterLog = waterLog
+                }
+                
+                context.insert(waterLog)
+            }
+            
             if importSettings, let userSettings = appData.userSettings {
                 userSettings.applyTo(settings: CloudSettings.shared)
             }
@@ -200,8 +210,8 @@ class DataTransferManager {
             try deleteAllEntities(of: CaloriesLog.self, in: context)
             try deleteAllEntities(of: CustomFood.self, in: context)
             try deleteAllEntities(of: Measurement.self, in: context)
-            
-            try context.save()
+            try deleteAllEntities(of: WaterEntry.self, in: context)
+            try deleteAllEntities(of: WaterLog.self, in: context)
         } catch {
             debugLog("Error during clearAllData: \(error.localizedDescription)")
             throw error

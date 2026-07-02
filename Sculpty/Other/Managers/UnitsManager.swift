@@ -19,6 +19,15 @@ final class UnitsManager {
         }
     }
     
+    static var volume: String {
+        switch selection {
+        case "Metric":
+            return "mL"
+        default:
+            return "oz"
+        }
+    }
+    
     static var shortLength: String {
         switch selection {
         case "Metric":

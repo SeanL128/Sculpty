@@ -21,6 +21,7 @@ struct OptionsDataSection: View {
     @State private var isCreatingBackup: Bool = false
     @State private var isCreatingWorkoutLogsCSV: Bool = false
     @State private var isCreatingCaloriesLogsCSV: Bool = false
+    @State private var isCreatingWaterLogsCSV: Bool = false
     
     private var hasWorkoutLogs: Bool {
         !((try? context.fetch(FetchDescriptor<WorkoutLog>()))?.isEmpty ?? true)
@@ -28,9 +29,16 @@ struct OptionsDataSection: View {
     private var hasCaloriesLogs: Bool {
         !((try? context.fetch(FetchDescriptor<CaloriesLog>()))?.filter { !$0.entries.isEmpty }.isEmpty ?? true)
     }
+    private var hasWaterLogs: Bool {
+        !((try? context.fetch(FetchDescriptor<WaterLog>()))?.filter { !$0.entries.isEmpty }.isEmpty ?? true)
+    }
     
     private var isCreating: Bool {
-        isCreatingBackup || isCreatingWorkoutLogsCSV || isCreatingCaloriesLogsCSV || iCloudManager.isBackingUp
+        isCreatingBackup ||
+        isCreatingWorkoutLogsCSV ||
+        isCreatingCaloriesLogsCSV ||
+        isCreatingWaterLogsCSV ||
+        iCloudManager.isBackingUp
     }
     
     var body: some View {
@@ -147,6 +155,13 @@ struct OptionsDataSection: View {
                             action: { shareCSV(csvString: getCaloriesCSV(), name: "SculptyCaloriesLogs") },
                             feedback: .impact(weight: .medium)
                         )
+                        
+                        OptionsButtonRow(
+                            title: isCreatingWaterLogsCSV ? "Creating CSV..." : "Export Water Data to CSV",
+                            isValid: hasWaterLogs && !isCreating,
+                            action: { shareCSV(csvString: getWaterCSV(), name: "SculptyWaterLogs") },
+                            feedback: .impact(weight: .medium)
+                        )
                     }
                 }
                 
@@ -191,6 +206,7 @@ struct OptionsDataSection: View {
                     let measurements = try backgroundContext.fetch(FetchDescriptor<Measurement>())
                     let customFoods = try backgroundContext.fetch(FetchDescriptor<CustomFood>())
                     let caloriesLogs = try backgroundContext.fetch(FetchDescriptor<CaloriesLog>())
+                    let waterLogs = try backgroundContext.fetch(FetchDescriptor<WaterLog>())
 
                     let defaultExerciseIDs = Set(defaultExercises.map { $0.id })
                     let filteredExercises = fetchedExercises.filter { !defaultExerciseIDs.contains($0.id) }
@@ -202,6 +218,7 @@ struct OptionsDataSection: View {
                         measurements: measurements,
                         customFoods: customFoods,
                         caloriesLogs: caloriesLogs,
+                        waterLogs: waterLogs,
                         includeSettings: true
                     )
                     
@@ -302,6 +319,28 @@ struct OptionsDataSection: View {
             for log in caloriesLogs {
                 for entry in log.entries {
                     rows.append("\"\(formatDate(log.date))\",\"\(formatTime(log.date))\",\"\(entry.name)\",\"\(entry.calories) cal\",\"\(entry.carbs)g\",\"\(entry.protein)g\",\"\(entry.fat)g\"") // swiftlint:disable:this line_length
+                }
+            }
+            
+            return rows.joined(separator: "\n")
+        } catch {
+            debugLog("Error writing CSV file: \(error.localizedDescription)")
+            return ""
+        }
+    }
+    
+    private func getWaterCSV() -> String {
+        do {
+            var rows: [String] = []
+            rows.reserveCapacity(500)
+            
+            rows.append("Date,Time,Amount")
+            
+            let waterLogs = try context.fetch(FetchDescriptor<WaterLog>())
+            
+            for log in waterLogs {
+                for entry in log.entries {
+                    rows.append("\"\(formatDate(log.date))\",\"\(formatTime(log.date))\",\"\(entry.amount)\(entry.units)\"") // swiftlint:disable:this line_length
                 }
             }
             

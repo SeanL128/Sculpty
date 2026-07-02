@@ -155,8 +155,18 @@ class iCloudBackupManager: ObservableObject {
             object: nil,
             queue: .main
         ) { [weak self] _ in
+            var backgroundTaskID: UIBackgroundTaskIdentifier = .invalid
+            backgroundTaskID = UIApplication.shared.beginBackgroundTask(withName: "AutoBackup") {
+                UIApplication.shared.endBackgroundTask(backgroundTaskID)
+                backgroundTaskID = .invalid
+            }
+            
             Task { @MainActor in
                 await self?.performAutoBackupIfNeeded()
+                
+                if backgroundTaskID != .invalid {
+                    UIApplication.shared.endBackgroundTask(backgroundTaskID)
+                }
             }
         }
     }
@@ -191,6 +201,7 @@ class iCloudBackupManager: ObservableObject {
                     let measurements = try backgroundContext.fetch(FetchDescriptor<Measurement>())
                     let customFoods = try backgroundContext.fetch(FetchDescriptor<CustomFood>())
                     let caloriesLogs = try backgroundContext.fetch(FetchDescriptor<CaloriesLog>())
+                    let waterLogs = try backgroundContext.fetch(FetchDescriptor<WaterLog>())
 
                     let defaultExerciseIDs = Set(defaultExercises.map { $0.id })
                     let filteredExercises = fetchedExercises.filter { !defaultExerciseIDs.contains($0.id) }
@@ -202,6 +213,7 @@ class iCloudBackupManager: ObservableObject {
                         measurements: measurements,
                         customFoods: customFoods,
                         caloriesLogs: caloriesLogs,
+                        waterLogs: waterLogs,
                         includeSettings: true
                     )
                     
