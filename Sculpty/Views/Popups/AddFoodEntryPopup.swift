@@ -55,19 +55,19 @@ struct AddFoodEntryPopup: View {
         if entry.calories == -1 {
             entry.calories = 0
             
-            nameInput = ""
-            caloriesInput = ""
-            carbsInput = ""
-            proteinInput = ""
-            fatInput = ""
+            _nameInput = State(initialValue: "")
+            _caloriesInput = State(initialValue: "")
+            _carbsInput = State(initialValue: "")
+            _proteinInput = State(initialValue: "")
+            _fatInput = State(initialValue: "")
             
             newEntry = true
         } else {
-            nameInput = entry.name
-            caloriesInput = "\(entry.calories.formatted())"
-            carbsInput = "\(entry.carbs.formatted())"
-            proteinInput = "\(entry.protein.formatted())"
-            fatInput = "\(entry.fat.formatted())"
+            _nameInput = State(initialValue: entry.name)
+            _caloriesInput = State(initialValue: "\(entry.calories.formatted())")
+            _carbsInput = State(initialValue: "\(entry.carbs.formatted())")
+            _proteinInput = State(initialValue: "\(entry.protein.formatted())")
+            _fatInput = State(initialValue: "\(entry.fat.formatted())")
             
             newEntry = false
         }

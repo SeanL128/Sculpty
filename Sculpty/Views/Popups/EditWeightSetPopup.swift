@@ -37,7 +37,7 @@ struct EditWeightSetPopup: View {
         self.restTime = restTime
         restTimer = timer
         
-        self.disableType = disableType
+        _disableType = State(initialValue: disableType)
         
         _updatedSet = State(initialValue: set)
         

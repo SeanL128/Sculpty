@@ -35,11 +35,11 @@ struct AddWaterEntryPopup: View {
         if entry.amount == -1 {
             entry.amount = 0
             
-            amountInput = ""
+            _amountInput = State(initialValue: "")
             
             newEntry = true
         } else {
-            amountInput = "\(entry.amount.formatted())"
+            _amountInput = State(initialValue: "\(entry.amount.formatted())")
             
             newEntry = false
         }

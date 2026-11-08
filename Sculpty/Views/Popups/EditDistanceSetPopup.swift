@@ -41,16 +41,16 @@ struct EditDistanceSetPopup: View {
         self.restTime = restTime
         restTimer = timer
         
-        self.disableType = disableType
+        _disableType = State(initialValue: disableType)
         
         _updatedSet = State(initialValue: set)
         
         let total = Int(set.time ?? 0)
-        hours = total / 3600
-        minutes = (total % 3600) / 60
-        seconds = total % 60
+        _hours = State(initialValue: total / 3600)
+        _minutes = State(initialValue: (total % 3600) / 60)
+        _seconds = State(initialValue: total % 60)
         
-        distanceString = (set.distance ?? 0).formatted()
+        _distanceString = State(initialValue: (set.distance ?? 0).formatted())
     }
     
     var body: some View {
