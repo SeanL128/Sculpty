@@ -27,7 +27,7 @@ All notable changes to Sculpty are documented here. The format follows [Keep a C
 ### Changed
 - App Store maintenance release. The commit history carries no detailed notes for it.
 
-## [1.0.0] - 2025-08-13
+## [1.0.0] - 2025-07
 
 ### Added
 - First App Store release.

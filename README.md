@@ -34,7 +34,7 @@ Then pick your team under Signing & Capabilities and run the `Sculpty` scheme. R
 
 ## Roadmap
 
-- [x] v1.0 released on the App Store (August 2025)
+- [x] v1.0 released on the App Store (July 2025)
 - [x] Food search and barcode scanning through a FatSecret proxy
 - [x] Home Screen widgets and a workout Live Activity
 - [x] iCloud backups and settings sync
